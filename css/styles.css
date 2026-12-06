@@ -1,1508 +1,561 @@
-/* ===========================================
-   ESTILO GENERAL
-=========================================== */
+/* ==========================================================
+   Los 7 hábitos de la gente altamente efectiva
+   Estilos según el sistema de diseño "Los 7 hábitos"
+   Paleta: morado, dorado, bronce, blanco y negro
+   ========================================================== */
+
+:root {
+  /* Color */
+  --morado-500: #7b3fa0;
+  --morado-700: #5f2d79;
+  --morado-900: #382044;
+  --morado-tinta: #3b2147;
+  --dorado-500: #d4af37;
+  --dorado-300: #e6c85c;
+  --dorado-brillo: #ffd700;
+  --bronce: #b08d57;
+  --blanco: #ffffff;
+  --negro: #000000;
+
+  /* Tipografía */
+  --manuscrita: "Caveat", "Segoe Print", cursive;
+  --nota: "Patrick Hand", "Comic Sans MS", cursive;
+
+  /* Espaciado */
+  --espacio-sm: 15px;
+  --espacio-md: 20px;
+  --espacio-lg: 25px;
+  --espacio-xl: 30px;
+  --espacio-2xl: 35px;
+
+  /* Radios */
+  --radio-md: 10px;
+  --radio-lg: 15px;
+  --radio-xl: 20px;
+  --radio-circulo: 50%;
+
+  /* Sombras (todas doradas) */
+  --sombra-tarjeta: 0 4px 10px rgba(212, 175, 55, 0.35);
+  --sombra-elevada: 0 8px 20px rgba(212, 175, 55, 0.45);
+  --sombra-cita: 8px 8px 0 #d4af37;
+  --sombra-texto: 1px 1px 3px #d4af37;
+
+  --alto-reproductor: 150px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: var(--espacio-md); }
+
+body {
+  margin: 0;
+  padding: var(--espacio-md);
+  padding-bottom: calc(var(--alto-reproductor) + var(--espacio-xl));
+  background: var(--morado-500);
+  color: var(--blanco);
+  font-family: var(--nota);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.contenedor { max-width: 960px; margin: 0 auto; }
+
+/* ---------- Texto ---------- */
+h1, h2, h3, p, li, blockquote, figcaption, cite { text-shadow: var(--sombra-texto); }
+
+p { margin: 0 0 1em; text-align: justify; }
+
+strong { color: var(--dorado-500); }
+
+a { color: var(--blanco); }
+a:active { color: var(--dorado-brillo); }
+
+/* ---------- Encabezado ---------- */
+.encabezado {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  gap: var(--espacio-xl);
+  align-items: center;
+  background: var(--morado-700);
+  border: 3px solid var(--bronce);
+  border-radius: var(--radio-lg);
+  padding: var(--espacio-lg);
+  box-shadow: var(--sombra-tarjeta);
+}
+
+.portada {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 4px solid var(--dorado-500);
+  border-radius: var(--radio-md);
+}
+
+.titulo-principal {
+  font-family: var(--manuscrita);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.2;
+  color: var(--dorado-500);
+  margin: 0 0 var(--espacio-sm);
+}
 
-body{
-    background-color:#7B3FA0;
-    color:#FFFFFF;
-    font-family:Arial, Helvetica, sans-serif;
-    margin:0;
-    padding:20px;
-    line-height:1.8;
-}
-
-
-/* ===========================================
-   TÍTULO PRINCIPAL
-=========================================== */
-
-h1{
-    color:#D4AF37;
-    text-align:center;
-    font-size:40px;
-    text-shadow:3px 3px 6px #8B7500;
-    background-color:#5F2D79;
-    border:3px solid #B08D57;
-    border-radius:10px;
-    padding:15px;
-    margin:20px auto 30px;
-}
-
-
-/* ===========================================
-   SUBTÍTULOS
-=========================================== */
-
-h2{
-    color:#D4AF37;
-    text-shadow:2px 2px 4px #8B7500;
-}
-
-h3{
-    color:#FFFFFF;
-    text-shadow:1px 1px 3px #D4AF37;
-}
-
-
-/* ===========================================
-   PÁRRAFOS
-=========================================== */
-
-p{
-    color:#FFFFFF;
-    text-shadow:1px 1px 3px #D4AF37;
-    text-align:justify;
-    line-height:1.8;
-}
-
-
-/* ===========================================
-   TEXTO DESTACADO
-=========================================== */
-
-strong{
-    color:#D4AF37;
-}
-
-
-/* ===========================================
-   MENÚ DE NAVEGACIÓN
-=========================================== */
-
-nav{
-    background-color:#5F2D79;
-    padding:20px;
-    border:3px solid #D4AF37;
-    border-radius:10px;
-    text-align:left;
-    margin:30px auto;
-    box-shadow:0 4px 10px rgba(0,0,0,0.3);
-}
-
-
-/* ===========================================
-   TÍTULO DEL MENÚ
-=========================================== */
-
-#menu h2{
-    text-align:left;
-    color:#D4AF37;
-    margin-top:0;
-    margin-bottom:20px;
-}
-
-
-/* ===========================================
-   ÍNDICE
-   ALINEADO HACIA LA IZQUIERDA
-=========================================== */
-
-#menu ol{
-    list-style-position:inside;
-    padding:0;
-    margin:20px 0;
-    text-align:left;
-    line-height:2;
-}
-
-/* ===========================================
-   ELEMENTOS DEL ÍNDICE
-=========================================== */
-
-#menu ol li{
-    color:#FFFFFF;
-    background:none;
-    border:none;
-    padding:5px 10px;
-    margin:3px 0;
-    font-weight:normal;
-    box-shadow:none;
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   ENLACES DEL ÍNDICE
-=========================================== */
-
-#menu ol li a{
-    color:#FFFFFF;
-    text-decoration:none;
-    font-weight:bold;
-    transition:0.3s ease;
-}
-
-#menu ol li a:hover{
-    color:#D4AF37;
-}
-
-
-/* ===========================================
-   ENLACES GENERALES
-=========================================== */
-
-a{
-    color:#FFFFFF;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-a:hover{
-    color:#D4AF37;
-}
-
-a:active{
-    color:#FFD700;
-}
-
-
-/* ===========================================
-   SECCIONES
-=========================================== */
-
-section{
-    background-color:#5F2D79;
-    border:3px solid #B08D57;
-    border-radius:15px;
-    padding:25px;
-    margin:35px 0;
-    box-shadow:0 4px 10px rgba(0,0,0,0.3);
-}
-
-
-/* ===========================================
-   ARTÍCULOS
-=========================================== */
-
-article{
-    width:100%;
-    box-sizing:border-box;
-}
-
-
-/* ===========================================
-   LÍNEAS HORIZONTALES
-=========================================== */
-
-hr{
-    border:none;
-    border-top:2px solid #D4AF37;
-    margin:30px 0;
-}
-
-
-/* ===========================================
-   LISTAS CON BULLETS AZULES
-=========================================== */
-
-ul{
-    list-style:none;
-    padding:10px 0;
-    margin:25px 0;
-}
-
-
-/* ===========================================
-   TODOS LOS TEXTOS DE LOS BULLETS
-   SON AZULES
-=========================================== */
-
-ul li{
-    position:relative;
-    color:#5DADE2;
-    padding:8px 20px 8px 35px;
-    margin:6px 0;
-    line-height:1.7;
-    text-shadow:1px 1px 3px #1F4E79;
-}
-
-
-/* ===========================================
-   ROMBO AZUL
-=========================================== */
-
-ul li::before{
-    content:"◆";
-    position:absolute;
-    left:5px;
-    top:8px;
-    color:#5DADE2;
-    font-size:17px;
-    text-shadow:1px 1px 2px #1F4E79;
-}
-
-
-/* ===========================================
-   LISTAS NUMERADAS DE LOS CAPÍTULOS
-=========================================== */
-
-main ol{
-    list-style:none;
-    counter-reset:lista;
-    padding:10px 0;
-    margin:30px 0;
-}
-
-
-/* ===========================================
-   ELEMENTOS DE LAS LISTAS NUMERADAS
-=========================================== */
-
-main ol > li{
-    counter-increment:lista;
-    position:relative;
-
-    color:#3B2147;
-    background-color:#D4AF37;
-
-    padding:18px 25px 18px 70px;
-    margin:0;
-
-    border-bottom:2px solid #B08D57;
-
-    line-height:1.7;
-    transition:0.3s ease;
-
-    box-sizing:border-box;
-}
-
-
-/* ===========================================
-   NÚMERO DENTRO DEL CÍRCULO
-=========================================== */
-
-main ol > li::before{
-    content:counter(lista);
-
-    position:absolute;
-
-    left:18px;
-    top:50%;
-
-    transform:translateY(-50%);
-
-    width:35px;
-    height:35px;
-
-    border:2px solid #FFFFFF;
-    border-radius:50%;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    color:#FFFFFF;
-
-    font-weight:bold;
-
-    background-color:#7B3FA0;
-
-    box-shadow:0 2px 5px rgba(0,0,0,0.3);
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   TEXTO DESTACADO EN LISTAS NUMERADAS
-=========================================== */
-
-main ol > li strong{
-    color:#7B3FA0;
-}
-
-
-/* ===========================================
-   EFECTO HOVER DE LAS LISTAS NUMERADAS
-=========================================== */
-
-main ol > li:hover{
-    background-color:#E6C85C;
-    padding-left:78px;
-    border-bottom-color:#7B3FA0;
-}
-
-
-/* ===========================================
-   HOVER DEL CÍRCULO
-=========================================== */
-
-main ol > li:hover::before{
-    background-color:#D4AF37;
-    color:#382044;
-    border-color:#FFFFFF;
-}
-
-
-/* ===========================================
-   7 ÁREAS CLAVE
-=========================================== */
-
-.areas-clave{
-    list-style:none;
-
-    counter-reset:lista;
-
-    background-color:#D4AF37;
-
-    border-left:5px solid #B08D57;
-
-    border-radius:10px;
-
-    padding:10px 0;
-
-    margin:30px 0;
-
-    box-shadow:0 4px 10px rgba(0,0,0,0.3);
-}
-
-
-/* ===========================================
-   ELEMENTOS DE 7 ÁREAS CLAVE
-=========================================== */
-
-.areas-clave li{
-    counter-increment:lista;
-
-    position:relative;
-
-    color:#3B2147;
-
-    background-color:#D4AF37;
-
-    padding:18px 25px 18px 70px;
-
-    margin:0;
-
-    border-bottom:2px solid #B08D57;
-
-    line-height:1.7;
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   NÚMEROS DE 7 ÁREAS CLAVE
-=========================================== */
-
-.areas-clave li::before{
-    content:counter(lista);
-
-    position:absolute;
-
-    left:18px;
-    top:50%;
-
-    transform:translateY(-50%);
-
-    width:35px;
-    height:35px;
-
-    border:2px solid #FFFFFF;
-
-    border-radius:50%;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    color:#FFFFFF;
-
-    font-weight:bold;
-
-    background-color:#7B3FA0;
-
-    box-shadow:0 2px 5px rgba(0,0,0,0.3);
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   HOVER DE 7 ÁREAS CLAVE
-=========================================== */
-
-.areas-clave li:hover{
-    background-color:#E6C85C;
-
-    padding-left:78px;
-
-    border-bottom-color:#7B3FA0;
-}
-
-
-.areas-clave li:hover::before{
-    background-color:#D4AF37;
-
-    color:#382044;
-
-    border-color:#FFFFFF;
-}
-
-
-/* ===========================================
-   LISTA DE ROMBOS
-=========================================== */
-
-.circulos{
-    list-style:none;
-
-    padding-left:20px;
-
-    margin:25px 0;
-}
-
-
-/* ===========================================
-   ELEMENTOS DE LISTA DE ROMBOS
-   TEXTO AZUL
-=========================================== */
-
-.circulos li{
-    position:relative;
-
-    color:#5DADE2;
-
-    margin:12px 0;
-
-    padding:8px 20px 8px 30px;
-
-    line-height:1.7;
-
-    text-shadow:1px 1px 3px #1F4E79;
-}
-
-
-/* ===========================================
-   ROMBO AZUL
-=========================================== */
-
-.circulos li::before{
-    content:"◆";
-
-    position:absolute;
-
-    left:0;
-    top:8px;
-
-    color:#5DADE2;
-
-    font-size:16px;
-
-    text-shadow:1px 1px 2px #1F4E79;
-}
-
-
-/* ===========================================
-   SECCIÓN GANAR-GANAR
-=========================================== */
-
-.seccion-ganar-ganar{
-    background-color:#382044;
-
-    border:2px solid #D4AF37;
-
-    border-radius:15px;
-
-    padding:25px;
-
-    margin:35px 0;
-
-    box-shadow:0 6px 15px rgba(0,0,0,0.35);
-
-    transition:0.4s ease;
-}
-
-
-/* ===========================================
-   TÍTULO GANAR-GANAR
-=========================================== */
-
-.ganar-ganar-titulo{
-    color:#D4AF37 !important;
-
-    font-size:28px;
-
-    font-weight:bold;
-
-    text-align:center;
-
-    text-transform:uppercase;
-
-    letter-spacing:2px;
-
-    text-shadow:2px 2px 4px #8B7500;
-
-    border-bottom:2px solid #B08D57;
-
-    padding-bottom:12px;
-}
-
-
-/* ===========================================
-   TEXTO GANAR-GANAR
-=========================================== */
-
-.seccion-ganar-ganar p:not(.ganar-ganar-titulo){
-    color:#FFFFFF;
-
-    text-shadow:1px 1px 3px #D4AF37;
-}
-
-
-/* ===========================================
-   HOVER GANAR-GANAR
-=========================================== */
-
-.seccion-ganar-ganar:hover{
-    background-color:#5F2D79;
-
-    border-color:#C97A5A;
-
-    box-shadow:0 8px 20px rgba(201,122,90,0.45);
-}
-
-
-.seccion-ganar-ganar:hover .ganar-ganar-titulo{
-    color:#FFFFFF !important;
-
-    border-color:#C97A5A;
-}
-
-
-.seccion-ganar-ganar:hover p:not(.ganar-ganar-titulo){
-    color:#D4AF37;
-}
-
-
-/* ===========================================
-   4 FORMAS DE MANTENER RELACIONES EXCELENTES
-=========================================== */
-
-.relaciones-excelentes{
-    list-style:none;
-
-    counter-reset:relaciones;
-
-    padding:10px 0;
-
-    margin:30px 0;
-}
-
-
-/* ===========================================
-   ELEMENTOS DE LA LISTA
-=========================================== */
-
-.relaciones-excelentes li{
-    counter-increment:relaciones;
-
-    position:relative;
-
-    color:#3B2147;
-
-    background-color:#D4AF37;
-
-    padding:18px 25px 18px 70px;
-
-    margin:0;
-
-    border-bottom:2px solid #B08D57;
-
-    line-height:1.7;
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   NUMERACIÓN
-=========================================== */
-
-.relaciones-excelentes li::before{
-    content:counter(relaciones);
-
-    position:absolute;
-
-    left:18px;
-    top:50%;
-
-    transform:translateY(-50%);
-
-    width:35px;
-    height:35px;
-
-    border:2px solid #FFFFFF;
-
-    border-radius:50%;
-
-    display:flex;
-
-    align-items:center;
-    justify-content:center;
-
-    color:#FFFFFF;
-
-    font-weight:bold;
-
-    background-color:#7B3FA0;
-
-    box-shadow:0 2px 5px rgba(0,0,0,0.3);
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   TEXTO DESTACADO
-=========================================== */
-
-.relaciones-excelentes strong{
-    color:#7B3FA0;
-}
-
-
-/* ===========================================
-   EFECTO HOVER
-=========================================== */
-
-.relaciones-excelentes li:hover{
-    background-color:#E6C85C;
-
-    padding-left:78px;
-
-    border-bottom-color:#7B3FA0;
-}
-
-
-.relaciones-excelentes li:hover::before{
-    background-color:#C97A5A;
-
-    border-color:#FFFFFF;
-}
-
-
-/* ===========================================
-   LISTA DE SINERGIA
-=========================================== */
-
-.lista-sinergia{
-    list-style:none;
-
-    counter-reset:sinergia;
-
-    padding:10px 0;
-
-    margin:30px 0;
-}
-
-
-/* ===========================================
-   ELEMENTOS DE SINERGIA
-=========================================== */
-
-.lista-sinergia li{
-    counter-increment:sinergia;
-
-    position:relative;
-
-    color:#3B2147;
-
-    background-color:#D4AF37;
-
-    padding:18px 25px 18px 70px;
-
-    margin:0;
-
-    border-bottom:2px solid #B08D57;
-
-    line-height:1.7;
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   NUMERACIÓN DE SINERGIA
-=========================================== */
-
-.lista-sinergia li::before{
-    content:counter(sinergia);
-
-    position:absolute;
-
-    left:18px;
-    top:50%;
-
-    transform:translateY(-50%);
-
-    width:35px;
-    height:35px;
-
-    border:2px solid #FFFFFF;
-
-    border-radius:50%;
-
-    display:flex;
-
-    align-items:center;
-    justify-content:center;
-
-    color:#FFFFFF;
-
-    font-weight:bold;
-
-    background-color:#7B3FA0;
-
-    box-shadow:0 2px 5px rgba(0,0,0,0.3);
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   HOVER DE SINERGIA
-=========================================== */
-
-.lista-sinergia li:hover{
-    background-color:#E6C85C;
-
-    padding-left:78px;
-
-    border-bottom-color:#7B3FA0;
-}
-
-
-.lista-sinergia li:hover::before{
-    background-color:#D4AF37;
-
-    color:#382044;
-
-    border-color:#FFFFFF;
-}
-
-
-/* ===========================================
-   CITAS
-   ESTILO UNIFICADO
-=========================================== */
-
-blockquote{
-    position:relative;
-
-    margin:50px auto 25px;
-
-    padding:35px 45px;
-
-    max-width:850px;
-
-    background-color:#1F3A5F;
-
-    color:#FFFFFF;
-
-    font-size:21px;
-
-    font-style:italic;
-
-    text-align:center;
-
-    line-height:1.8;
-
-    border:2px solid #C97A5A;
-
-    border-radius:25px 5px 25px 5px;
-
-    box-shadow:8px 8px 0 #D4AF37;
-
-    text-shadow:1px 1px 3px #000000;
-
-    box-sizing:border-box;
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   SÍMBOLO DE CITA
-=========================================== */
-
-blockquote::before{
-    content:"❝";
-
-    position:absolute;
-
-    top:-30px;
-    left:50%;
-
-    transform:translateX(-50%);
-
-    width:60px;
-    height:60px;
-
-    display:flex;
-
-    justify-content:center;
-    align-items:center;
-
-    background-color:#D4AF37;
-
-    color:#382044;
-
-    border:3px solid #C97A5A;
-
-    border-radius:50%;
-
-    font-size:42px;
-
-    font-style:normal;
-
-    box-shadow:0 4px 10px rgba(0,0,0,0.35);
-}
-
-
-/* ===========================================
-   HOVER DE LAS CITAS
-=========================================== */
-
-blockquote:hover{
-    transform:translateY(-3px);
-
-    box-shadow:10px 10px 0 #D4AF37;
-}
-
-
-/* ===========================================
-   IMÁGENES
-=========================================== */
-
-img{
-    display:block;
-
-    max-width:100%;
-
-    height:auto;
-
-    margin:20px auto;
-
-    border:4px solid #D4AF37;
-
-    border-radius:10px;
-}
-
-
-/* ===========================================
-   FIGURE
-=========================================== */
-
-figure{
-    text-align:center;
-
-    margin:30px auto;
-}
-
-
-/* ===========================================
-   FIGCAPTION
-=========================================== */
-
-figcaption{
-    color:#FFFFFF;
-
-    font-style:italic;
-
-    text-shadow:1px 1px 2px #C97A5A;
-}
-
-
-/* ===========================================
-   SVG
-=========================================== */
-
-svg{
-    display:block;
-
-    margin:30px auto;
-
-    max-width:100%;
-
-    height:auto;
-}
-
-
-/* ===========================================
-   AUDIO
-=========================================== */
-
-audio{
-    display:block;
-
-    width:80%;
-
-    max-width:700px;
-
-    margin:25px auto;
-}
-
-
-/* ===========================================
-   VIDEO
-=========================================== */
-
-video{
-    display:block;
-
-    width:80%;
-
-    max-width:800px;
-
-    margin:30px auto;
-
-    border:4px solid #D4AF37;
-
-    border-radius:10px;
-}
-
-
-/* ===========================================
-   IFRAMES
-=========================================== */
-
-iframe{
-    display:block;
-
-    max-width:100%;
-
-    margin:20px auto;
-
-    border:4px solid #D4AF37;
-
-    border-radius:10px;
-}
-
-
-/* ===========================================
-   CONTENEDOR DE SPOTIFY
-=========================================== */
-
-.spotify-container{
-    width:100%;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    margin:25px auto;
-}
-
-
-/* ===========================================
-   SPOTIFY
-=========================================== */
-
-.spotify-container iframe{
-    width:80%;
-
-    max-width:700px;
-
-    margin:0 auto;
-
-    border:4px solid #D4AF37;
-
-    border-radius:10px;
-}
-
-
-/* ===========================================
-   CONTENEDOR DE YOUTUBE
-=========================================== */
-
-.youtube-container{
-    width:100%;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    margin:30px auto;
-}
-
-
-/* ===========================================
-   YOUTUBE
-=========================================== */
-
-.youtube-container iframe{
-    width:560px;
-
-    max-width:100%;
-
-    margin:0 auto;
-
-    border:4px solid #D4AF37;
-
-    border-radius:10px;
-}
-
-
-/* ===========================================
-   CAPÍTULO 8
-=========================================== */
-
-#capitulo8{
-    background-color:#5F2D79;
-
-    border:2px solid #D4AF37;
-
-    border-radius:20px;
-
-    padding:35px;
-
-    margin:40px 0;
-
-    box-shadow:0 8px 20px rgba(0,0,0,0.35);
-}
-
-
-/* ===========================================
-   CAPÍTULO 8 - TÍTULO
-=========================================== */
-
-#capitulo8 h2{
-    color:#D4AF37;
-
-    font-size:32px;
-
-    text-align:center;
-
-    text-transform:uppercase;
-
-    letter-spacing:2px;
-
-    text-shadow:2px 2px 4px #8B7500;
-
-    margin-top:0;
-
-    margin-bottom:30px;
-}
-
-
-/* ===========================================
-   CAPÍTULO 8 - TEXTO
-=========================================== */
-
-#capitulo8 p{
-    color:#FFFFFF;
-
-    font-size:18px;
-
-    text-shadow:1px 1px 3px #D4AF37;
-}
-
-
-/* ===========================================
-   CAPÍTULO 8 - CITAS
-=========================================== */
-
-#capitulo8 blockquote{
-    position:relative;
-
-    margin:50px auto 25px;
-
-    padding:35px 45px;
-
-    max-width:850px;
-
-    background-color:#1F3A5F;
-
-    color:#FFFFFF;
-
-    font-size:21px;
-
-    font-style:italic;
-
-    text-align:center;
-
-    line-height:1.8;
-
-    border:2px solid #C97A5A;
-
-    border-radius:25px 5px 25px 5px;
-
-    box-shadow:8px 8px 0 #D4AF37;
-
-    text-shadow:1px 1px 3px #000000;
-}
-
-
-/* ===========================================
-   CAPÍTULO 8 - SÍMBOLO DE CITA
-=========================================== */
-
-#capitulo8 blockquote::before{
-    content:"❝";
-
-    position:absolute;
-
-    top:-30px;
-    left:50%;
-
-    transform:translateX(-50%);
-
-    width:60px;
-    height:60px;
-
-    display:flex;
-
-    justify-content:center;
-    align-items:center;
-
-    background-color:#D4AF37;
-
-    color:#382044;
-
-    border:3px solid #C97A5A;
-
-    border-radius:50%;
-
-    font-size:42px;
-
-    font-style:normal;
-
-    box-shadow:0 4px 10px rgba(0,0,0,0.35);
-}
-
-
-/* ===========================================
-   CAPÍTULO 9
-=========================================== */
-
-#capitulo9{
-    background-color:#5F2D79;
-
-    border:2px solid #D4AF37;
-
-    border-radius:20px;
-
-    padding:35px;
-
-    margin:40px 0;
-
-    box-shadow:0 8px 20px rgba(0,0,0,0.35);
-}
-
-
-/* ===========================================
-   CAPÍTULO 9 - TÍTULO
-=========================================== */
-
-#capitulo9 h2{
-    color:#D4AF37;
-
-    text-align:center;
-
-    font-size:32px;
-
-    text-transform:uppercase;
-
-    letter-spacing:2px;
-
-    text-shadow:2px 2px 4px #8B7500;
-
-    margin-top:0;
-
-    margin-bottom:30px;
-}
-
-
-/* ===========================================
-   CAPÍTULO 9 - TEXTO
-=========================================== */
-
-#capitulo9 p{
-    color:#FFFFFF;
-
-    font-size:18px;
-
-    line-height:1.8;
-
-    text-shadow:1px 1px 3px #D4AF37;
-}
-
-
-/* ===========================================
-   CAPÍTULO 9 - TÍTULO PRUEBA ESTO
-=========================================== */
-
-#capitulo9 h3{
-    color:#D4AF37;
-
-    text-align:center;
-
-    font-size:26px;
-
-    margin-top:45px;
-
-    margin-bottom:25px;
-
-    text-shadow:2px 2px 4px #8B7500;
-}
-
-
-/* ===========================================
-   CAPÍTULO 9 - BULLETS AZULES
-=========================================== */
-
-#capitulo9 ul{
-    list-style:none;
-
-    padding:10px 0;
-
-    margin:25px 0;
-}
-
-
-/* ===========================================
-   CAPÍTULO 9 - TEXTO AZUL
-=========================================== */
-
-#capitulo9 ul li{
-    position:relative;
-
-    color:#5DADE2;
-
-    font-size:18px;
-
-    padding:12px 20px 12px 40px;
-
-    margin:12px 0;
-
-    border-bottom:1px solid #B08D57;
-
-    text-shadow:1px 1px 3px #1F4E79;
-
-    transition:0.3s ease;
-}
-
-
-/* ===========================================
-   CAPÍTULO 9 - ROMBO AZUL
-=========================================== */
-
-#capitulo9 ul li::before{
-    content:"◆";
-
-    position:absolute;
-
-    left:8px;
-
-    top:12px;
-
-    color:#5DADE2;
-
-    font-size:16px;
-
-    text-shadow:1px 1px 2px #1F4E79;
-}
-
-
-/* ===========================================
-   CAPÍTULO 9 - HOVER BULLET
-=========================================== */
-
-#capitulo9 ul li:hover{
-    color:#D4AF37;
-
-    padding-left:48px;
-
-    border-bottom-color:#D4AF37;
-}
-
-
-/* ===========================================
-   RESPONSIVE
-=========================================== */
-
-@media (max-width:768px){
-
-    body{
-        padding:10px;
-    }
-
-    h1{
-        font-size:30px;
-        padding:15px;
-    }
-
-    section{
-        padding:18px;
-    }
-
-    nav{
-        padding:15px;
-    }
-
-    #menu ol{
-        padding:0 5px;
-        line-height:1.8;
-    }
-
-    main ol > li{
-        padding:18px 18px 18px 65px;
-    }
-
-    main ol > li:hover{
-        padding-left:70px;
-    }
-
-    .areas-clave li{
-        padding-left:65px;
-    }
-
-    .areas-clave li:hover{
-        padding-left:70px;
-    }
-
-    .relaciones-excelentes li{
-        padding-left:65px;
-    }
-
-    .relaciones-excelentes li:hover{
-        padding-left:70px;
-    }
-
-    .lista-sinergia li{
-        padding-left:65px;
-    }
-
-    .lista-sinergia li:hover{
-        padding-left:70px;
-    }
-
-    blockquote{
-        padding:35px 25px;
-        font-size:18px;
-        box-shadow:6px 6px 0 #D4AF37;
-    }
-
-    blockquote::before{
-        width:55px;
-        height:55px;
-        font-size:38px;
-    }
-
-    audio{
-        width:100%;
-    }
-
-    .spotify-container iframe{
-        width:100%;
-    }
-
-    .youtube-container iframe{
-        width:100%;
-        height:auto;
-        aspect-ratio:16 / 9;
-    }
-
-    video{
-        width:100%;
-    }
-
-    #capitulo8,
-    #capitulo9{
-        padding:20px;
-    }
-
-    #capitulo8 h2,
-    #capitulo9 h2{
-        font-size:25px;
-    }
-}
-
-
-/* ===========================================
-   PANTALLAS MUY PEQUEÑAS
-=========================================== */
-
-@media (max-width:480px){
-
-    h1{
-        font-size:25px;
-    }
-
-    h2{
-        font-size:22px;
-    }
-
-    h3{
-        font-size:19px;
-    }
-
-    p{
-        text-align:left;
-    }
-
-    #menu h2{
-        text-align:left;
-    }
-
-    #menu ol{
-        text-align:center;
-        font-size:15px;
-    }
-
-    main ol > li{
-        padding:16px 15px 16px 60px;
-    }
-
-    main ol > li::before{
-        left:14px;
-        width:32px;
-        height:32px;
-    }
-
-    main ol > li:hover{
-        padding-left:64px;
-    }
-
-    .relaciones-excelentes li{
-        padding:16px 15px 16px 60px;
-    }
-
-    .relaciones-excelentes li:hover{
-        padding-left:64px;
-    }
-
-    .lista-sinergia li{
-        padding:16px 15px 16px 60px;
-    }
-
-    .lista-sinergia li:hover{
-        padding-left:64px;
-    }
-
-    blockquote{
-        padding:32px 18px;
-        font-size:17px;
-    }
-}
-
-.cq-app{
-  --card:#ffffff; --ink:#1c2433; --muted:#5c667a; --line:#d5dae3; --soft:#f1f4f8;
-  --accent:#1f6f8b; --on-accent:#ffffff;
-  --ok:#17653f; --ok-bg:#e2f3e9; --bad:#a3322a; --bad-bg:#fbe7e4;
-  max-width:640px; margin:0 auto; padding:16px; box-sizing:border-box;
-  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); line-height:1.5;
-}
-@media (prefers-color-scheme:dark){
-  .cq-app{
-    --card:#1b2230; --ink:#e8ecf3; --muted:#a2adc0; --line:#37425a; --soft:#242d3f;
-    --accent:#5bb4d2; --on-accent:#10202a;
-    --ok:#7ad3a0; --ok-bg:#173326; --bad:#f09b93; --bad-bg:#3a1e1c;
-  }
+.autor {
+  font-family: var(--manuscrita);
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 var(--espacio-md);
+  color: var(--blanco);
+  text-align: left;
+}
+
+.etiquetas { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: var(--espacio-md); }
+.etiqueta {
+  border: 2px solid var(--dorado-500);
+  border-radius: 999px;
+  padding: 2px 14px;
+  font-size: 15px;
+  background: var(--morado-900);
+}
+
+.boton-escuchar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--manuscrita);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--morado-tinta);
+  background: var(--dorado-500);
+  border: 2px solid var(--bronce);
+  border-radius: var(--radio-md);
+  padding: 6px 22px;
+  cursor: pointer;
+  box-shadow: var(--sombra-tarjeta);
+}
+.boton-escuchar:hover { background: var(--dorado-300); }
+.boton-escuchar svg { width: 26px; height: 26px; }
+
+/* ---------- Menú ---------- */
+.menu {
+  margin: var(--espacio-xl) 0;
+  background: var(--morado-700);
+  border: 2px solid var(--dorado-500);
+  border-radius: var(--radio-md);
+  padding: var(--espacio-md);
+  box-shadow: var(--sombra-tarjeta);
+}
+.menu h2 {
+  font-family: var(--manuscrita);
+  font-size: 28px;
+  color: var(--dorado-500);
+  margin: 0 0 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.menu ol { margin: 0; padding-left: 1.4em; columns: 2; column-gap: var(--espacio-xl); }
+.menu li { break-inside: avoid; margin-bottom: 4px; }
+.menu a { text-decoration: none; }
+.menu a:hover { color: var(--dorado-300); text-decoration: underline; }
+
+/* ---------- Secciones ---------- */
+.seccion {
+  background: var(--morado-700);
+  border: 3px solid var(--bronce);
+  border-radius: var(--radio-lg);
+  padding: var(--espacio-lg);
+  margin-bottom: var(--espacio-2xl);
+  box-shadow: var(--sombra-tarjeta);
+}
+
+.seccion.destacado {
+  background: var(--morado-900);
+  border: 3px solid var(--dorado-500);
+  border-radius: var(--radio-xl);
+  padding: var(--espacio-2xl);
+  box-shadow: var(--sombra-elevada);
+}
+.seccion.destacado p { font-size: 18px; }
+
+.cabecera-capitulo {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-sm);
+  margin-bottom: var(--espacio-md);
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--bronce);
+}
+.cabecera-capitulo .icono { width: 48px; height: 48px; flex: none; }
+
+.titulo-capitulo {
+  flex: 1;
+  margin: 0;
+  font-family: var(--manuscrita);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--dorado-500);
+}
+
+.boton-capitulo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radio-circulo);
+  border: 2px solid var(--dorado-500);
+  background: var(--morado-900);
+  color: var(--dorado-500);
+  cursor: pointer;
+}
+.boton-capitulo:hover { background: var(--dorado-500); color: var(--morado-900); }
+.boton-capitulo svg { width: 22px; height: 22px; }
+
+.subtitulo {
+  font-family: var(--manuscrita);
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--dorado-500);
+  text-align: center;
+  margin: var(--espacio-md) 0;
+}
+
+/* Tarjeta ganar-ganar dentro de prioridades */
+.tarjeta-destacada {
+  background: var(--morado-900);
+  border: 3px solid var(--bronce);
+  border-radius: var(--radio-lg);
+  padding: var(--espacio-lg);
+  margin: var(--espacio-xl) 0 0;
+  box-shadow: var(--sombra-tarjeta);
+}
+.titulo-destacado {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-sm);
+  font-family: var(--manuscrita);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--dorado-500);
+  margin: 0 0 var(--espacio-md);
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--bronce);
+}
+.titulo-destacado .icono { width: 40px; height: 40px; }
+
+/* ---------- Listas ---------- */
+.lista-rombo { list-style: none; padding: 0; margin: var(--espacio-md) 0; }
+.lista-rombo li { position: relative; padding-left: 1.6em; margin-bottom: 8px; }
+.lista-rombo li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  color: var(--dorado-500);
+}
+
+.lista-numerada {
+  list-style: none;
+  counter-reset: paso;
+  padding: 0;
+  margin: var(--espacio-xl) 0;
+  background: var(--dorado-500);
+  border-radius: var(--radio-lg);
+  overflow: hidden;
+  box-shadow: var(--sombra-tarjeta);
+}
+.lista-numerada > li {
+  counter-increment: paso;
+  display: flex;
+  gap: var(--espacio-sm);
+  align-items: center;
+  padding: 12px var(--espacio-md);
+  color: var(--morado-tinta);
+  text-shadow: none;
+  border-bottom: 2px solid var(--bronce);
+  transition: background 0.2s;
+}
+.lista-numerada > li:last-child { border-bottom: 0; }
+.lista-numerada > li:hover { background: var(--dorado-300); }
+.lista-numerada > li::before {
+  content: counter(paso);
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: var(--radio-circulo);
+  background: var(--morado-500);
+  border: 2px solid var(--blanco);
+  color: var(--blanco);
+  font-weight: 700;
+}
+.lista-numerada strong { color: var(--morado-900); }
+
+/* Lista de hábitos: icono en lugar del número */
+.lista-habitos > li::before { display: none; }
+.lista-habitos .icono-habito {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radio-circulo);
+  background: var(--morado-900);
+  border: 2px solid var(--blanco);
+  display: grid;
+  place-items: center;
+}
+.lista-habitos .icono-habito svg { width: 32px; height: 32px; }
+.lista-habitos li { align-items: center; font-size: 18px; }
+
+/* ---------- Citas ---------- */
+.cita {
+  position: relative;
+  margin: calc(var(--espacio-xl) + 20px) var(--espacio-sm) var(--espacio-xl);
+  padding: 40px var(--espacio-lg) var(--espacio-md);
+  background: var(--morado-900);
+  border: 2px solid var(--dorado-500);
+  border-radius: 25px 5px 25px 5px;
+  box-shadow: var(--sombra-cita);
+  text-align: center;
+}
+.cita .sello {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radio-circulo);
+  background: var(--dorado-500);
+  border: 2px solid var(--morado-900);
+  display: grid;
+  place-items: center;
+}
+.cita .sello svg { width: 40px; height: 40px; }
+.cita p {
+  font-size: 21px;
+  font-style: italic;
+  text-align: center;
+  margin: 0;
+}
+.cita cite {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--manuscrita);
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--dorado-500);
+}
+
+/* ---------- Lectura en curso ---------- */
+.leyendo {
+  outline: 2px dashed var(--dorado-500);
+  outline-offset: 4px;
+  border-radius: 6px;
+  background: rgba(212, 175, 55, 0.14);
+}
+.lista-numerada > li.leyendo { background: var(--dorado-300); outline-color: var(--morado-900); }
+
+[data-leer] { cursor: pointer; }
+
+/* ---------- Pie ---------- */
+.pie {
+  text-align: center;
+  font-family: var(--manuscrita);
+  font-size: 22px;
+  color: var(--dorado-500);
+  border-top: 2px solid var(--dorado-500);
+  padding-top: var(--espacio-md);
+}
+
+/* ==========================================================
+   Reproductor de audio (voz del navegador)
+   ========================================================== */
+.reproductor {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  background: var(--morado-900);
+  border-top: 3px solid var(--dorado-500);
+  box-shadow: 0 -6px 18px rgba(212, 175, 55, 0.3);
+  padding: 10px var(--espacio-md) 12px;
+}
+.reproductor .contenedor { display: grid; gap: 8px; }
+
+.rep-info { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.rep-info .icono { width: 34px; height: 34px; flex: none; }
+.rep-capitulo {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--manuscrita);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dorado-500);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rep-tiempo { font-size: 15px; white-space: nowrap; }
+
+.rep-barra {
+  position: relative;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--morado-700);
+  border: 1px solid var(--bronce);
+  cursor: pointer;
+}
+.rep-barra-relleno {
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--bronce), var(--dorado-500));
+}
+.rep-marca {
+  position: absolute;
+  top: -3px;
+  width: 2px;
+  height: 14px;
+  background: var(--blanco);
+  opacity: 0.55;
+}
+
+.rep-controles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.rep-botones { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+.rep-btn {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radio-circulo);
+  border: 2px solid var(--bronce);
+  background: var(--morado-700);
+  color: var(--dorado-500);
+  cursor: pointer;
+  font-family: var(--nota);
+}
+.rep-btn:hover { border-color: var(--dorado-500); background: var(--morado-500); }
+.rep-btn:focus-visible, .rep-select:focus-visible { outline: 3px solid var(--dorado-brillo); outline-offset: 2px; }
+.rep-btn svg { width: 22px; height: 22px; }
+.rep-btn .num {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -42%);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--blanco);
+}
+.rep-btn:has(.num) svg { width: 28px; height: 28px; }
+.rep-btn.principal {
+  width: 56px;
+  height: 56px;
+  background: var(--dorado-500);
+  color: var(--morado-900);
+  border-color: var(--blanco);
+}
+.rep-btn.principal:hover { background: var(--dorado-300); }
+.rep-btn.principal svg { width: 28px; height: 28px; }
+
+.rep-ajustes { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.rep-ajustes label { display: flex; align-items: center; gap: 6px; font-size: 15px; }
+.rep-ajustes label svg { width: 20px; height: 20px; color: var(--dorado-500); }
+.rep-select {
+  font-family: var(--nota);
+  font-size: 15px;
+  color: var(--blanco);
+  background: var(--morado-700);
+  border: 2px solid var(--bronce);
+  border-radius: var(--radio-md);
+  padding: 4px 8px;
+  max-width: 230px;
+}
+
+.rep-aviso { font-size: 14px; color: var(--dorado-300); margin: 0; text-align: center; }
+
+.oculto { display: none !important; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 800px) {
+  :root { --alto-reproductor: 210px; }
+  .encabezado { grid-template-columns: 1fr; text-align: center; }
+  .encabezado .portada { max-width: 300px; margin: 0 auto; }
+  .autor { text-align: center; }
+  .etiquetas { justify-content: center; }
+  .titulo-principal { font-size: 30px; }
+  .titulo-capitulo { font-size: 25px; }
+  .cita p { font-size: 18px; }
+  .menu ol { columns: 1; }
+}
+
+@media (max-width: 520px) {
+  body { padding: 12px; padding-bottom: calc(var(--alto-reproductor) + var(--espacio-xl)); }
+  p { text-align: left; }
+  .titulo-principal { font-size: 25px; }
+  .titulo-capitulo { font-size: 22px; letter-spacing: 1px; }
+  .cita p { font-size: 17px; }
+  .seccion, .seccion.destacado { padding: var(--espacio-md); }
+  .rep-btn { width: 38px; height: 38px; }
+  .rep-btn.principal { width: 50px; height: 50px; }
+  .rep-select { max-width: 160px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* ==========================================================
+   Iconos en blanco y negro: insignia blanca con borde dorado
+   para que se aprecien sobre los fondos morados
+   ========================================================== */
+.cabecera-capitulo .icono,
+.titulo-destacado .icono,
+.rep-info .icono {
+  background: var(--blanco);
+  border: 3px solid var(--dorado-500);
+  border-radius: var(--radio-circulo);
+  padding: 7px;
+  box-shadow: var(--sombra-tarjeta);
+}
+.cabecera-capitulo .icono { width: 62px; height: 62px; }
+.titulo-destacado .icono { width: 52px; height: 52px; padding: 6px; }
+.rep-info .icono { width: 40px; height: 40px; padding: 4px; border-width: 2px; }
+
+.cita .sello {
+  width: 66px;
+  height: 66px;
+  top: -33px;
+  background: var(--blanco);
+  border: 3px solid var(--dorado-500);
+  box-shadow: 0 0 0 3px var(--morado-900);
+}
+.cita .sello svg { width: 42px; height: 42px; }
+
+.lista-habitos .icono-habito {
+  width: 50px;
+  height: 50px;
+  background: var(--blanco);
+  border: 3px solid var(--morado-900);
+}
+.lista-habitos .icono-habito svg { width: 34px; height: 34px; }
+
+@media (max-width: 520px) {
+  .cabecera-capitulo .icono { width: 50px; height: 50px; padding: 5px; }
 }

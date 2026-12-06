@@ -1,1051 +1,533 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-<meta charset="UTF-8">
-
-<title>Los 7 hábitos de la gente altamente efectiva de Stephen Covey</title>
-
-<link rel="stylesheet" href="css/styles.css">
-
-<link rel="icon" href="img/Portada.jpeg" type="image/png">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los 7 hábitos de la gente altamente efectiva</title>
+  <meta name="description" content="Resumen y notas de Los 7 hábitos de la gente altamente efectiva de Stephen R. Covey, con lectura en voz alta.">
+  <link rel="icon" type="image/png" href="IMG/favicon.png">
+  <link rel="apple-touch-icon" href="IMG/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Fira+Sans:wght@800&family=Fira+Sans+Condensed:wght@300&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
+<body>
 
-<body id="pagina">
+<!-- ==========================================================
+     Iconos (blanco y negro sobre círculo blanco)
+     ========================================================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Hábito 1: proactividad -->
+    <symbol id="i-habito-1" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="24" cy="24" r="19" fill="#d4af37"/>
+      <path d="M27 9 L16 27 H24 L21 39 L33 20 H25 Z" fill="#000000"/>
+    </symbol>
+    <!-- Hábito 2: meta (bandera de carreras a cuadros blanco y negro) -->
+    <symbol id="i-habito-2" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 44 V5"/>
+      <rect x="11" y="7" width="29" height="21" fill="#ffffff"/>
+      <path d="M11 7 h7.25 v7 H11z M25.5 7 h7.25 v7 H25.5z M18.25 14 h7.25 v7 h-7.25z M32.75 14 H40 v7 h-7.25z M11 21 h7.25 v7 H11z M25.5 21 h7.25 v7 H25.5z" fill="#000000" stroke="none"/>
+      <rect x="11" y="7" width="29" height="21"/>
+      <path d="M6 44 H17"/>
+    </symbol>
+    <!-- Hábito 3: prioridades (matriz Eisenhower, cuadrante 2 resaltado) -->
+    <symbol id="i-habito-3" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="6" width="36" height="36" rx="4"/>
+      <path d="M24 6 H38 a4 4 0 0 1 4 4 V24 H24 Z" fill="#000000"/>
+      <path d="M24 6 V42 M6 24 H42"/>
+      <path d="M28 15.5 l3.5 3.5 l6 -7" stroke="#ffffff" stroke-width="3"/>
+    </symbol>
+    <!-- Hábito 4: ganar-ganar (dos flechas que suben juntas) -->
+    <symbol id="i-habito-4" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 43 H43" stroke-width="3"/>
+      <path d="M12 38 V22 H8 L16 10 L24 22 H20 V38 Z" fill="#000000"/>
+      <path d="M28 38 V22 H24.5 L32 10 L40 22 H36 V38 Z" fill="#ffffff"/>
+    </symbol>
+    <!-- Hábito 5: comprender (dos globos de diálogo) -->
+    <symbol id="i-habito-5" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 6 H29 a3 3 0 0 1 3 3 V22 a3 3 0 0 1 -3 3 H15 L9 30 V25 H5 a3 3 0 0 1 -3 -3 V9 a3 3 0 0 1 3 -3z" fill="#000000"/>
+      <path d="M8 13 H26 M8 18 H20" stroke="#ffffff"/>
+      <path d="M36 18 H43 a3 3 0 0 1 3 3 V34 a3 3 0 0 1 -3 3 H42 V42 L36 37 H22 a3 3 0 0 1 -3 -3 V29"/>
+      <path d="M26 31 H39"/>
+    </symbol>
+    <!-- Hábito 6: sinergia (tres círculos que se cruzan) -->
+    <symbol id="i-habito-6" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="24" cy="16" r="11"/>
+      <circle cx="16" cy="30" r="11"/>
+      <circle cx="32" cy="30" r="11"/>
+      <path d="M24 21.5 L28.6 26 Q26.5 28.5 24 28.5 Q21.5 28.5 19.4 26 Z" fill="#000000"/>
+    </symbol>
+    <!-- Hábito 7: afilar el hacha -->
+    <symbol id="i-habito-7" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 44 L29 13" stroke-width="3.5"/>
+      <path d="M22 11 C27 4 39 4 43 11 C45 16 42 22 36 25 L22 16 Z" fill="#000000"/>
+      <path d="M37 24 C41 21 44 16 42.5 10.5" stroke="#ffffff" stroke-width="1.8"/>
+      <path d="M6 12 l3.5 3 M4 20 h4.5 M13 4 v4.5"/>
+    </symbol>
+    <!-- Libro -->
+    <symbol id="i-libro" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 12 C19 8 11 8 4 10 V39 C11 37 19 37 24 41 Z" fill="#d4af37"/>
+      <path d="M24 12 C29 8 37 8 44 10 V39 C37 37 29 37 24 41 Z"/>
+      <path d="M29 17 C33 15.5 36 15.5 39 16 M29 23 C33 21.5 36 21.5 39 22 M29 29 C33 27.5 36 27.5 39 28"/>
+    </symbol>
+    <!-- Cita -->
+    <symbol id="i-cita" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="20" fill="#000000"/>
+      <path d="M13 32 V25 C13 19 15.5 15.5 21 14 L22 17 C18.5 18.3 17.5 20.5 17.5 23 H21.5 V32 Z M26.5 32 V25 C26.5 19 29 15.5 34.5 14 L35.5 17 C32 18.3 31 20.5 31 23 H35 V32 Z" fill="#ffffff"/>
+    </symbol>
+    <!-- Paradigma: el ojo con que vemos el mundo -->
+    <symbol id="i-paradigma" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 24 C10 13 17 9 24 9 C31 9 38 13 45 24 C38 35 31 39 24 39 C17 39 10 35 3 24 Z" fill="#ffffff"/>
+      <circle cx="24" cy="24" r="10" fill="#000000"/>
+      <circle cx="24" cy="24" r="4" fill="#ffffff" stroke="none"/>
+      <circle cx="28" cy="20" r="2" fill="#ffffff" stroke="none"/>
+    </symbol>
+    <!-- Círculo de preocupación (punteado) e influencia (negro, crece hacia afuera) -->
+    <symbol id="i-circulos" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="24" cy="24" r="20.5" stroke-dasharray="3.5 4"/>
+      <circle cx="24" cy="24" r="11" fill="#000000"/>
+      <path d="M24 18 V30 M18 24 H30 M24 18 l-2.5 2.5 M24 18 l2.5 2.5 M30 24 l-2.5 -2.5 M30 24 l-2.5 2.5 M24 30 l-2.5 -2.5 M24 30 l2.5 -2.5 M18 24 l2.5 -2.5 M18 24 l2.5 2.5" stroke="#ffffff" stroke-width="2"/>
+    </symbol>
+    <!-- Banco emocional (corazón con moneda) -->
+    <symbol id="i-banco" viewBox="0 0 48 48" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 42 C12 33 4 26 4 17 C4 11 8.5 7 14 7 C18.5 7 22 10 24 13 C26 10 29.5 7 34 7 C39.5 7 44 11 44 17 C44 26 36 33 24 42Z" fill="#000000"/>
+      <circle cx="24" cy="22" r="8" fill="#ffffff"/>
+      <path d="M24 17.5 V26.5 M26.5 19.5 H22.8 a1.7 1.7 0 0 0 0 3.4 H25.2 a1.7 1.7 0 0 1 0 3.4 H21.5" stroke-width="2"/>
+    </symbol>
 
-
-<!-- ================= HEADER ================= -->
-<header id="encabezado">
-
-<h1 id="titulo">
-Los 7 hábitos de la gente altamente efectiva de Stephen Covey
-</h1>
-
-<div id="logo">
-
-    <figure>
-
-        <img src="img/Jaguar Negro Podcast.jpeg" alt="Jaguar Negro Podcast" width="400">
-
-        <figcaption>Portada del podcast</figcaption>
-
-    </figure>
-
-</header>
-
-<!-- ================= PORTADA SVG ================= -->
-
-<svg width="400px" viewBox="0 0 680 920" xmlns="http://www.w3.org/2000/svg">
-
-  <!-- Fondo blanco -->
-  <rect width="680" height="920" fill="#ffffff"/>
-
-  <!-- Franja morada superior -->
-  <rect x="0" y="0" width="680" height="68" fill="#7B3FA0"/>
-
-  <text x="340" y="43"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="22"
-    font-weight="700"
-    fill="#ffffff"
-    text-anchor="middle"
-    letter-spacing="3">EDICIÓN REVISADA Y ACTUALIZADA</text>
-
-  <!-- Autor -->
-  <text x="340" y="148"
-    font-family="Arial Black, Arial, sans-serif"
-    font-size="60"
-    font-weight="900"
-    fill="#111111"
-    text-anchor="middle"
-    letter-spacing="2">STEPHEN R. COVEY</text>
-
-  <!-- Sombra del 7 -->
-  <text x="82" y="570"
-    font-family="Arial Black, Arial, sans-serif"
-    font-size="430"
-    font-weight="900"
-    fill="#C97A5A">7</text>
-
-  <!-- 7 principal -->
-  <text x="72" y="560"
-    font-family="Arial Black, Arial, sans-serif"
-    font-size="430"
-    font-weight="900"
-    fill="#7B3FA0">7</text>
-
-  <!-- Texto -->
-  <text x="68" y="430"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="38"
-    font-weight="700"
-    fill="#111111">LOS</text>
-
-  <text x="280" y="455"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="52"
-    font-weight="900"
-    fill="#111111">HÁBITOS</text>
-
-  <text x="310" y="520"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="52"
-    font-weight="700"
-    fill="#111111">DE LA</text>
-
-  <text x="260" y="600"
-    font-family="Arial Black, Arial, sans-serif"
-    font-size="100"
-    font-weight="900"
-    fill="#7B3FA0">GENTE</text>
-
-  <text x="340" y="695"
-    font-family="Arial Black, Arial, sans-serif"
-    font-size="82"
-    font-weight="900"
-    fill="#111111"
-    text-anchor="middle">ALTAMENTE</text>
-
-  <text x="340" y="800"
-    font-family="Arial Black, Arial, sans-serif"
-    font-size="105"
-    font-weight="900"
-    fill="#7B3FA0"
-    text-anchor="middle">EFECTIVA</text>
-
-  <!-- Círculo -->
-  <circle cx="566" cy="310" r="88" fill="#C97A5A"/>
-
-  <text x="566" y="282"
-    font-family="Arial Black, Arial, sans-serif"
-    font-size="42"
-    font-weight="900"
-    fill="#ffffff"
-    text-anchor="middle">40</text>
-
-  <text x="566" y="308"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="14"
-    font-weight="700"
-    fill="#ffffff"
-    text-anchor="middle">MILLONES DE</text>
-
-  <text x="566" y="328"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="14"
-    font-weight="700"
-    fill="#ffffff"
-    text-anchor="middle">EJEMPLARES</text>
-
-  <text x="566" y="348"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="14"
-    font-weight="700"
-    fill="#ffffff"
-    text-anchor="middle">VENDIDOS</text>
-
-  <!-- Franja morada inferior -->
-  <rect x="0" y="852" width="680" height="68" fill="#7B3FA0"/>
-
+    <!-- Iconos del reproductor (heredan el color del botón) -->
+    <symbol id="r-play" viewBox="0 0 24 24"><path d="M7 4.5 L19.5 12 L7 19.5 Z" fill="currentColor"/></symbol>
+    <symbol id="r-pausa" viewBox="0 0 24 24"><rect x="6" y="4.5" width="4.2" height="15" rx="1.2" fill="currentColor"/><rect x="13.8" y="4.5" width="4.2" height="15" rx="1.2" fill="currentColor"/></symbol>
+    <symbol id="r-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></symbol>
+    <symbol id="r-cap-ant" viewBox="0 0 24 24"><rect x="4.5" y="5" width="2.6" height="14" rx="1" fill="currentColor"/><path d="M19.5 5 L8.5 12 L19.5 19Z" fill="currentColor"/></symbol>
+    <symbol id="r-cap-sig" viewBox="0 0 24 24"><rect x="16.9" y="5" width="2.6" height="14" rx="1" fill="currentColor"/><path d="M4.5 5 L15.5 12 L4.5 19Z" fill="currentColor"/></symbol>
+    <symbol id="r-atras" viewBox="0 0 24 24"><path d="M12 6 L3 12 L12 18Z M21 6 L12 12 L21 18Z" fill="currentColor"/></symbol>
+    <symbol id="r-adelante" viewBox="0 0 24 24"><path d="M3 6 L12 12 L3 18Z M12 6 L21 12 L12 18Z" fill="currentColor"/></symbol>
+    <symbol id="r-girar-atras" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10 A8 8 0 1 1 6.5 17.5"/><path d="M4 4.5 V10 H9.5"/></symbol>
+    <symbol id="r-girar-adelante" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10 A8 8 0 1 0 17.5 17.5"/><path d="M20 4.5 V10 H14.5"/></symbol>
+    <symbol id="r-voz" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11 a6.5 6.5 0 0 0 13 0 M12 17.5 V21.5 M8.5 21.5 H15.5"/></symbol>
+    <symbol id="r-velocidad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 17 A9 9 0 1 1 20.5 17"/><path d="M12 14 L16.5 8.5"/><circle cx="12" cy="14" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="r-audifonos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15 V12 a8 8 0 0 1 16 0 V15"/><rect x="3" y="14" width="4.5" height="7" rx="1.5" fill="currentColor"/><rect x="16.5" y="14" width="4.5" height="7" rx="1.5" fill="currentColor"/></symbol>
+  </defs>
 </svg>
 
-<hr>
+<div class="contenedor">
 
-<!-- ================= NAVEGACIÓN ================= -->
+  <!-- ==========================================================
+       Encabezado
+       ========================================================== -->
+  <header class="encabezado">
+    <svg viewBox="0 0 600 800" role="img" aria-labelledby="pt pd" class="portada">
+  <title id="pt">Los 7 hábitos de la gente altamente efectiva — portada ilustrada</title>
+  <desc id="pd">Título en letra sans gruesa y ligera sobre fondo morado, con una escalera de siete peldaños dorados que sube hacia un sol.</desc>
+  <defs>
+    <style>
+      .grueso{font-family:"Fira Sans","Montserrat","Arial Black",sans-serif;font-weight:800}
+      .ligero{font-family:"Fira Sans Condensed","Arial Narrow",sans-serif;font-weight:300}
+    </style>
+    <linearGradient id="pfondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f2d79"/><stop offset="1" stop-color="#382044"/>
+    </linearGradient>
+    <linearGradient id="poro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6c85c"/><stop offset="1" stop-color="#b08d57"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#pfondo)"/>
+  <rect x="22" y="22" width="556" height="756" rx="20" fill="none" stroke="#b08d57" stroke-width="3"/>
 
-<nav id="menu">
+  <!-- Autor -->
+  <text x="300" y="98" class="grueso" font-size="42" fill="#ffffff" text-anchor="middle" letter-spacing="2">STEPHEN R. COVEY</text>
+  <line x1="70" y1="124" x2="530" y2="124" stroke="#d4af37" stroke-width="3"/>
 
-    <h2>Contenido</h2>
+  <!-- Sol -->
+  <g transform="translate(-5 135) scale(0.85) translate(84 38)">
+  <circle cx="478" cy="215" r="56" fill="#d4af37" opacity="0.16"/>
+  <circle cx="478" cy="215" r="34" fill="url(#poro)"/>
+  <g stroke="#d4af37" stroke-width="3" stroke-linecap="round">
+    <line x1="478" y1="142" x2="478" y2="158"/><line x1="478" y1="272" x2="478" y2="288"/>
+    <line x1="405" y1="215" x2="421" y2="215"/><line x1="535" y1="215" x2="551" y2="215"/>
+    <line x1="427" y1="164" x2="438" y2="175"/><line x1="518" y1="255" x2="529" y2="266"/>
+    <line x1="529" y1="164" x2="518" y2="175"/><line x1="438" y1="255" x2="427" y2="266"/>
+  </g>
+  </g>
 
-    <ol>
+  <!-- Título: grueso en dorado, ligero en blanco -->
+  <g text-anchor="start">
+    <text x="62" y="205" class="ligero" font-size="72" fill="#ffffff">LOS</text>
+    <text x="58" y="290" class="grueso" font-size="84" fill="#d4af37">7 HÁBITOS</text>
+    <text x="62" y="352" class="ligero" font-size="64" fill="#ffffff">DE LA</text>
+    <text x="58" y="436" class="grueso" font-size="84" fill="#d4af37">GENTE</text>
+    <text x="62" y="506" class="ligero" font-size="72" fill="#ffffff">ALTAMENTE</text>
+    <text x="58" y="592" class="grueso" font-size="84" fill="#d4af37">EFECTIVA</text>
+  </g>
 
-        <li><a href="#capitulo1">Los hábitos correctos son el secreto del éxito en la vida</a></li>
+  <!-- Escalera de siete peldaños -->
+  <g fill="url(#poro)" stroke="#382044" stroke-width="2">
+    <rect x="300" y="722" width="38" height="34" rx="4"/>
+    <rect x="334" y="704" width="38" height="52" rx="4"/>
+    <rect x="368" y="686" width="38" height="70" rx="4"/>
+    <rect x="402" y="668" width="38" height="88" rx="4"/>
+    <rect x="436" y="650" width="38" height="106" rx="4"/>
+    <rect x="470" y="632" width="38" height="124" rx="4"/>
+    <rect x="504" y="614" width="38" height="142" rx="4"/>
+  </g>
+  <g class="grueso" font-size="18" fill="#382044" text-anchor="middle">
+    <text x="319" y="745">1</text><text x="353" y="727">2</text><text x="387" y="709">3</text><text x="421" y="691">4</text>
+    <text x="455" y="673">5</text><text x="489" y="655">6</text><text x="523" y="637">7</text>
+  </g>
+  <line x1="60" y1="756" x2="560" y2="756" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+</svg>
+    <div>
+      <h1 class="titulo-principal">Los 7 hábitos de la gente altamente efectiva</h1>
+      <p class="autor">Stephen Covey</p>
+      <button class="boton-escuchar" type="button" id="btn-escuchar-todo">
+        <svg aria-hidden="true"><use href="#r-audifonos"/></svg>
+        Escuchar el resumen
+      </button>
+    </div>
+  </header>
 
-        <li><a href="#capitulo2">Céntrate en áreas específicas de tu vida y modifica tus paradigmas para iniciar un cambio duradero</a></li>
+  <!-- ==========================================================
+       Menú de capítulos (se llena también el reproductor)
+       ========================================================== -->
+  <nav class="menu" aria-label="Capítulos">
+    <h2>Capítulos</h2>
+    <ol id="menu-capitulos"></ol>
+  </nav>
 
-        <li><a href="#capitulo3">Debemos desarrollar nuestra capacidad proactiva en vez de reactiva</a></li>
+  <main>
 
-        <li><a href="#capitulo4">Aprende a crear imágenes mentales concretas y mensajes claros sobre tu objetivo</a></li>
+    <!-- ----- Extracto ----- -->
+    <section class="seccion" id="extracto" data-capitulo="Extracto" data-icono="i-libro">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-libro"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Extracto</h2>
+      </div>
+      <p data-leer>Stephen R. Covey (1932-2012) fue empresario, profesor, conferenciante y escritor especializado en el comportamiento efectivo. Él mismo definió los hábitos básicos necesarios para mejorar gradualmente nuestra vida.</p>
+    </section>
 
-        <li><a href="#capitulo5">Establece tus prioridades y busca resultado que sean beneficiosos para todos</a></li>
+    <!-- ----- 1 ----- -->
+    <section class="seccion" id="habitos-correctos" data-capitulo="Los hábitos correctos son el secreto del éxito en la vida" data-icono="i-libro">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-libro"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Los hábitos correctos son el secreto del éxito en la vida</h2>
+      </div>
+      <p data-leer>Los humanos necesitamos hábitos. Nuestras rutinas definen nuestro carácter y ejercen una fuerza invisible sobre nuestro comportamiento.</p>
+      <p data-leer>La mejor manera de alcanzar cualquier objetivo que merezca la pena es entrenarnos para hacer las cosas que nos llevarán a conseguir nuestro objetivo sin esfuerzo.</p>
+      <p data-leer>La parte más difícil y la más importante, es estar dispuesto a introducir un cambio duradero en tu vida. El verdadero cambio ocurre de adentro hacia afuera.</p>
+      <p data-leer>Se pueden aprender habilidades específicas para conseguir cambios de comportamiento.</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-paradigma"/></svg></span>
+        <p data-leer>El cambio de carácter es más duradero que el cambio de comportamiento.</p>
+      </blockquote>
+      <p data-leer>Se debe ajustar la forma de ver el mundo, las creencias y hábitos para encaminarse hacia un éxito sostenido.</p>
+      <p data-leer>Cualidades como la fidelidad, integridad y honradez solo pueden surgir del interior.</p>
+      <p data-leer>Se pueden ajustar las creencias y desarrollarlos hábitos que te harán altamente efectivo.</p>
+    </section>
 
-        <li><a href="#capitulo6">Establece buenas relaciones con los demás realizando depósitos en sus cuentas bancarias emocioanales</a></li>
+    <!-- ----- 2 ----- -->
+    <section class="seccion" id="paradigmas" data-capitulo="Céntrate en áreas especificas de tu vida y modifica tus paradigmas para iniciar un cambio duradero." data-icono="i-paradigma">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-paradigma"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Céntrate en áreas especificas de tu vida y modifica tus paradigmas para iniciar un cambio duradero.</h2>
+      </div>
+      <h3 class="subtitulo" data-leer>7 áreas clave para ser una persona altamente efectiva.</h3>
+      <ol class="lista-numerada">
+        <li data-leer>Actuar no reaccionar.</li>
+        <li data-leer>Prever las consecuencias antes de poner manos a la obra.</li>
+        <li data-leer>Establecer prioridades en vez de priorizar la agenda.</li>
+        <li data-leer>Buscar beneficios comunes.</li>
+        <li data-leer>Escuchar a los demás antes de intentar ser escuchado.</li>
+        <li data-leer>Trabajar con los demás para conseguir resultados de manera exponencial.</li>
+        <li data-leer>Mantener en funcionamiento un sistema efectivo.</li>
+      </ol>
+      <p data-leer>Una vez centrada la atención en esas áreas clave se deberá a empezar a explorar los paradigmas.</p>
+      <p data-leer>Los paradigmas son los lentes a través del cual vemos el mundo que nos rodea. Dos personas pueden mirar a una multitud y ver cosas totalmente diferentes.</p>
+      <p data-leer>Una persona con un paradigma negativo verá continuamente la negatividad, mientras que con uno positivo encontrará consuelo incluso en el dolor.</p>
+      <p data-leer>Nuestro conjunto de paradigmas determina nuestro carácter. Esos paradigmas puede marcar la diferencia entre el éxito y el fracaso en los negocios y en las relaciones. El cambio de patrón se produce cuando cuestionamos nuestros comportamientos y actitudes y los modificamos progresivamente.</p>
+      <p data-leer>Mientras Stephen Covey viajaba un domingo por la mañana en un vagón del metro relativamente silencioso. Un hombre y sus hijos subieron, y el vehículo se volvió ruidoso inmediatamente. Sorprendentemente el hombre no hizo nada para controlar a sus hijos.</p>
+      <p data-leer>Covey se irrito tanto por el ruido que pidió al padre que se encargara de sus hijos. El hombre respondió que no se había percatado del comportamiento de sus hijos, ya que acababan de salir del hospital donde su amada esposa y madre de sus hijos había muerto. No quería controlar a sus hijos porque estaban angustiados.</p>
+      <p data-leer>Esta respuesta hizo que el estado de animo de Covey pasara de irritación y enfado a compasión y voluntad de ayudar. Este es el poder del paradigma.</p>
+      <p data-leer>Los cambios de paradigmas nos suelen ser repentinos. Requieren un intento voluntario de cambiar la forma en que se percibe las cosas para desarrollar cualidades universalmente reconocidas como caritativas.</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-paradigma"/></svg></span>
+        <p data-leer>Nuestro paradigmas correctos o incorrectos, son las fuentes de nuestra actitud y comportamiento y, en última instancia, de nuestras relaciones con los demás.</p>
+        <cite data-leer>Stephen R. Covey.</cite>
+      </blockquote>
+    </section>
 
-        <li><a href="#capitulo7">Se respetuoso y abierto con lo requisitos escenciales para coneguir sinergia</a></li>
+    <!-- ----- 3 ----- -->
+    <section class="seccion" id="proactividad" data-capitulo="Debemos desarrollar nuestra capacidad proactiva en vez de reactiva" data-icono="i-habito-1">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-habito-1"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Debemos desarrollar nuestra capacidad proactiva en vez de reactiva</h2>
+      </div>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-habito-1"/></svg></span>
+        <p data-leer>Ser proactivo significa asumir la responsabilidad de tus actos en lugar de culpar a las circunstancias.</p>
+      </blockquote>
+      <p data-leer>Las personas reactivas hacen que su comportamiento y emociones suelen estar dictados por las circunstancias y los sentimientos externos.</p>
+      <p data-leer>Cuando pide un taxi y otra persona se sube, lo más probable es que le eches la culpa. Las personas reactivas tampoco asumen responsabilidades cuando las cosas no salen según lo previsto.</p>
+      <p data-leer>Las personas proactivas creen que su estado de ánimo o su comportamiento están en función de su actitud interna. En lugar de culpar a los demás por el fracaso, buscan el camino a seguir.</p>
+      <p data-leer>Covey describe a las personas proactivas en función de 2 círculos concéntricos:</p>
+      <ul class="lista-rombo">
+        <li data-leer>Circulo de preocupación, y el</li>
+        <li data-leer>Circulo de influencia</li>
+      </ul>
+      <p data-leer>Lo que yo Fern el Jaguar Negro siempre he relacionado con la plegaria de la serenidad, aquella que dice:</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-circulos"/></svg></span>
+        <p data-leer>Acepta las cosas que no puedes cambiar, ten el valor de cambiar las que si pueden y ten la sabiduría para conocer la diferencias.</p>
+      </blockquote>
+      <p data-leer>Esto porque el primer circulo, el de las preocupaciones, como su nombre lo indica se refiere a las cosas que no podemos cambiar, como las facturas, los prestamos, el clima, la política y la economía. Mientras que el segundo circulo, el de las influencias representa lo que si podemos cambiar. El circulo e influencia crece cuando nos enfocamos en lo que podemos cambia y se reduce cuando nos centramos en tenemos poco o ningún control.</p>
+      <p data-leer>La proactividad puede convertirnos en una persona muy competente en las circunstancias más extremas.</p>
+      <p data-leer>Recuerdo cuando yo realice una investigación sobre OKRs (Objetivos clave), Inteligencia artificial y Berchmarking y se lo presente a mi Manager. Lo primero que me pregunto fue si alguien me lo había solicitado y yo respondí que fue por iniciativa propia, para poner mi granito de arena en la compañía a lo que el respondió que le sorprendía positivamente mi proactividad, algo que me hizo muy feliz y me motivó a ser proactivo, tomando la iniciativa, desde entonces los otros gerentes me buscaban directamente a mi para investigar temas y hacer presentaciones.</p>
+      <p data-leer>Otro caso que presenta el libro es cuando Victor Frankl, neurólogo austriaco, fue encarcelado repentinamente en campos de concentración alemanes durante la segunda guerra mundial. A pesar de las torturas y condiciónese deplorables no dejo de responder en lugar de reaccionar a las circunstancias. Toda su atención se centro en  su mente, ya que era lo único que podía controlar. Pensó en una vida más feliz y en como narraría a los demás sus experiencias en los campos de concentración.</p>
+      <p data-leer>Se puede desafiar a uno mismo a ser proactivo durante 30 días. Elige asumir la responsabilidad cuando tengas la tentación de culpar a otros por tus aprietos.</p>
+      <p data-leer>Recuerda que el verdadero problema, no es le problema en si sino como se reacciona ante él.</p>
+    </section>
 
-        <li><a href="#capitulo8">Dedica tiempo para mejorar tu vida física, espiritual, mental y socal para seguir siendo muy efectivo</a></li>
+    <!-- ----- 4 ----- -->
+    <section class="seccion" id="objetivo" data-capitulo="Aprender a crear imágenes mentales concretas y mensajes claros sobre tu objetivo" data-icono="i-habito-2">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-habito-2"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Aprender a crear imágenes mentales concretas y mensajes claros sobre tu objetivo</h2>
+      </div>
+      <p data-leer>Hacemos las cosas 2 veces. Primero concebimos la idead en nuestra mente y luego la ejecutamos en el mundo real. Para tener éxito se debe visualizar lo que significa triunfar y luego ponerlo en práctica.</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-habito-3"/></svg></span>
+        <p data-leer>La planificación adecuada es la clave para la ejecución impecable de cualquier objetivo de merezca la pena.</p>
+      </blockquote>
+      <p data-leer>Dedicar tiempo a la planificación, escribir objetivos finales, anticipar los obstáculos, y planificar las soluciones con antelación. No se perderá si se piden indicaciones.</p>
+      <p data-leer>La visualización ayuda a aumentar la eficacia. Piensa en esto si te murieras hoy que te gustaría que dijera en tu funeral.</p>
+      <p data-leer>Muchos de nosotros trabajamos con eficiencia pero no con eficacia. Conseguimos objetivos que al final no importa.</p>
+      <p data-leer>Lo anterior me recordó una cita del clásico cuento de Alicia en el país de la maravillas, en la parte en que el gato risón le dice a Alicia:</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-libro"/></svg></span>
+        <p data-leer>Si no sabes a donde vas no importa que camino tomes.</p>
+      </blockquote>
+      <p data-leer>Sin un objetivo claro en mente, podrías estas progresando, pero no en la dirección correcta.</p>
+      <p data-leer>Lo que recuerda otra cita:</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-habito-2"/></svg></span>
+        <p data-leer>Es mejor dar cien pasos en la dirección correcta que mil en la equivocada.</p>
+      </blockquote>
+      <p data-leer>Ser efectivo significa perseguir las cosas que verdaderamente importan y comprender que todos lo demás en una pérdida de tiempo y esfuerzo.</p>
+      <p data-leer>Lo que recuerda el libro, el sutil arte de que casi todo te importe un carajo de Mark Mason.</p>
+      <p data-leer>Las personas proactivas no se limitan a alcanzar objetivos al azar. Viven su vida con determinación pirque son capaces de ver el panorama general e invertir sus recursos en lo que realmente importa.</p>
+      <p data-leer>Para definir tus objetivos y forma de pensar, escribir sobre tu ideología. Es una documento que acérala tus principios y valores fundamentales. Tu declaración de ideología guiará tus acciones. Redactar una declaración de este tipo requiere una profunda reflexión, no debe de hacerse a las prisas porque formará los cimiento de tu vida.</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-cita"/></svg></span>
+        <p data-leer>Una vez que tengas esa declaración, tendrás la esencia de tu propia proactividad. Tienes la visión y valores que dirigirán tu vida.</p>
+        <cite data-leer>Stephen R. Covey.</cite>
+      </blockquote>
+    </section>
 
-        <li><a href="#capitulo9">Conclusión</a></li>
+    <!-- ----- 5 ----- -->
+    <section class="seccion" id="prioridades" data-capitulo="Establece tus prioridades y busca resultados que sean beneficiosos para todos" data-icono="i-habito-3">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-habito-3"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Establece tus prioridades y busca resultados que sean beneficiosos para todos</h2>
+      </div>
+      <p data-leer>Hay muchas cosas que acaparan nuestra atención. Si no te ocupas, sacrificaras las cosas que importan por otras que no, pero que parecen necesitar nuestra atención urgentemente</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-habito-3"/></svg></span>
+        <p data-leer>Utiliza tu tiempo para establecer tus prioridades en lugar de priorizar tu agenda</p>
+      </blockquote>
+      <p data-leer>Para hacer esto Covey propone organizarse usando una matriz Eisenhower, que es una matriz dividida en 4 cuadrantes:</p>
+      <ul class="lista-rombo">
+        <li data-leer>Cosas urgentes e importantes</li>
+        <li data-leer>Cosas importantes y no urgentes</li>
+        <li data-leer>Cosas urgentes pero no importantes</li>
+        <li data-leer>Cosas ni importantes ni urgentes.</li>
+      </ul>
+      <p data-leer>Las más importantes es la segunda categoria</p>
+      <p data-leer>Yo personalmente desde que ley esto, lo he aplicado en todos mis trabajos, lo que ha servido para organizar mis actividades y siempre entregar la información en tiempo y forma.</p>
 
-        <li><a href="#capitulo10">Podcast</a></li>
+      <div class="tarjeta-destacada">
+        <h3 class="titulo-destacado" data-leer><svg class="icono" aria-hidden="true"><use href="#i-habito-4"/></svg>Mentalidad de ganar ganar</h3>
+        <p data-leer>En la mayoría de las situaciones, pensamos que otras persona tiene que perder para que nosotros ganemos, pero esto es un idea errónea, porque dos personas con enfoque ganar-perder pueden acabar perdiendo.</p>
+        <p data-leer>Normalmente hay suficiente para las necesidades de todos, pero no parar la codicia de todos.</p>
+        <p data-leer>Cuando pensamos en ganar-gana, creamos relaciones positivas que serán muy gratificantes a largo plazo.</p>
+        <p data-leer>Asegúrate de que todos salgan satisfechos en una negociación, aunque no se llegue a un acuerdo. Mientras las condiciones satisfagan a amabas partes, no es necesario manipular o presionar a la otra persona. Si este es el caso, ambos pierden: al final y acabo, no todo el mundo se siente bien después de presionar a alguien.</p>
+        <p data-leer>Para tener una mentalidad de ganar-ganar, tenemos que ser sensibles y pacientes. Estas cualidades crearan una atmósfera de confianza mutua para todos.</p>
+        <p data-leer>Que se puede hacer para conseguir una situación en la que todos salgan ganando en nuestra relación con consigues, hijos, padres, compañeros del trabajo. Habla con ellos para probar este nuevo acuerdo.</p>
+      </div>
+    </section>
 
-        <li><a href="#capitulo11">YouTube</a></li>
+    <!-- ----- 6 ----- -->
+    <section class="seccion" id="banco-emocional" data-capitulo="Establece buenas relaciones con los demás realizando depósitos en sus cuentas bancarias emocionales" data-icono="i-banco">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-banco"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Establece buenas relaciones con los demás realizando depósitos en sus cuentas bancarias emocionales</h2>
+      </div>
+      <p data-leer>La buena voluntad, el tiempo y el esfuerzo son los recuerdos que gastamos con los demás.</p>
+      <p data-leer>Cuanto más de ello invirtamos, más grande serán nuestros depósitos emocionales. Cada vez que hagamos daños a otras personas, estaremos retirando estos. De este modo, el estado de animo de nuestra relaciones venderá determinado por el saldo en su cuenta emocional. Un saldo positivo indica una relación sana, y viceversa.</p>
+      <p data-leer>La mejor estrategia para resolver posibles problemas es prevenirlos.</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-banco"/></svg></span>
+        <p data-leer>Cumplir las promesas es una señal de confianza, la moneda más valiosa del banco emocional.</p>
+      </blockquote>
+      <h3 class="subtitulo" data-leer>4 formas de mantener relaciones excelentes</h3>
+      <ol class="lista-numerada">
+        <li data-leer><span><strong>Empatía y una excelente capacidad de escucha:</strong> el egoísmo, la escasa empatía y las promesas incumplidas vuelve como karma.</span></li>
+        <li data-leer><span><strong>Integridad personal a través de la lealtad y sensibilidad hacia las necesidades de los demás:</strong> Hablar mal de la gente es lo contrario de esta virtud. Estar dispuesto a defender a alguien en su ausencia es un signo de cortesía.</span></li>
+        <li data-leer><span><strong>Dedica tiempo a los demás:</strong> Implicarse en las vidas ajenas es una forma sencilla de mantener relaciones sanas.</span></li>
+        <li data-leer><span><strong>Rendir cuentas:</strong> Los que reconocen sus errores y se disculpan tienen mayores depósitos el el banco emocional.</span></li>
+      </ol>
+      <p data-leer>¿Cómo nos sentiríamos si el médico nos fiera unas pastillas sin siquiera escucharnos? Efectivamente aceptaríamos sus indicaciones a disgusto. Esto lo hacemos todo el tiempo con quienes nos rodean. Apenas escuchamos para comprender; escuchamos para responder. Proyectamos nuestras preocupaciones y pensamientos en los demás.</p>
+      <p data-leer>La empatía es una de las acciones más valiosas en las que podemos invertir para realizar buenos depósitos e influir positivamente en la vida de los demás. La escucha empatía requiere que nos impliquemos con la forma de ver el mundo de la otra persona. Tenemos que sentir lo que siente y pensar lo que piensan.</p>
+      <p data-leer>Cuando practicamos la escucha empática, los demás se abren más con nosotros y aceptan nuestros consejos porque se dan cuenta de que estamos en sintonía con ellos. Por eso los buenos oyentes suelen tener relaciones sanas.</p>
+      <p data-leer>Recuerdo cuando en una comida en el trabajo escuchaba atentamente lo que los demás decían, sin decirles nada, dejándolos hablar antes de hablar yo. De esa manera me gane su confianza.</p>
+    </section>
 
-    </ol>
+    <!-- ----- 7 ----- -->
+    <section class="seccion" id="sinergia" data-capitulo="Ser respetuoso y abierto son los requisitos esenciales para conseguir sinergia" data-icono="i-habito-6">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-habito-6"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Ser respetuoso y abierto son los requisitos esenciales para conseguir sinergia</h2>
+      </div>
+      <p data-leer>Cuando la suma es más que las parte combinadas, aparecerá la sinergia. En otras palabras, uno más uno debe ser mayor que dos.</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-habito-6"/></svg></span>
+        <p data-leer>La sinergia exige que aportemos cosas diferentes y debemos valorarlo.</p>
+      </blockquote>
+      <h3 class="subtitulo" data-leer>Todos los hábitos anteriores construyen el siguiente:</h3>
+      <ol class="lista-numerada">
+        <li data-leer>Asumir responsabilidades</li>
+        <li data-leer>Escuchar a los demás para entenderlos</li>
+        <li data-leer>Valorar las contribuciones de los demás y</li>
+        <li data-leer>Aplicarlas para resolver un problemas común con el fin de generar sinergia.</li>
+      </ol>
+      <p data-leer>Después de leer este libro sobre el habito de la sinergia me llevo a investigar más del tema por lo que di con el podcast de Jorge Serratos Sinergéticos, el cual es altamente recomendable.</p>
+      <p data-leer>David Lilienthal fue nombrado director de la Comisión de Energía Atómica tras la Segunda Guerra Mundial. Reunió un equipo de las mejores mentes del país. Dedico las primeras semanas a que su equipo se conociera. Fue muy criticado por ello. Su objetivo era crear una atmósfera de confina. Este ejercicio. dio lugar a un ambiente de trabajo saludable que producto excelentes resultados.</p>
+      <p data-leer>Todos los miembros del grupo sentían respeto por los demás y encontraba soluciones a las discrepancias. Al observarse unos a otros como personalidades, su respeto se convirtió en comprensión. Como resultado la combinación de conocimientos, dio lugar a resultados efectivos. Esta estrategia de comunicación es factible y replicable en cualquier grupo. Su belleza reside en la comunicación respetuosa.</p>
+      <p data-leer>Lo que a mi me recuerda cuando participé en sesiones de Team Building con mis compañeros en todos los trabajos que he tenido, donde he propuesto desde comida, hasta dinámicas para conocernos como en GoKart y Gotcha.</p>
+      <p data-leer>El respeto requiere un gran madurez. El reconocimiento de las habilidades de los demás es suficiente para obtener resultados productivos. La confianza es un elemento clave de una colaboración madura.</p>
+      <p data-leer>Debemos interactuar con los demás con un motivo sincero. El resultado puede estar fuera de nuestro control pero debemos mantenernos optimistas y abiertos.</p>
+      <p data-leer>Abrir la mente es esencial para lograr la sinergia. Podemos encontrarla en nuestras relaciones con las personas con las que no nos llevamos bien si combinamos la confianza en nosotros mimos, la menta abierta y analizamos sus puntos de vista con objetividad.</p>
+    </section>
 
-</nav>
+    <!-- ----- 8 (capítulo destacado) ----- -->
+    <section class="seccion destacado" id="afilar-el-hacha" data-capitulo="Dedica tiempo para mejorar tu vida física, espiritual, mental y social para seguir siendo muy efectivo" data-icono="i-habito-7">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-habito-7"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Dedica tiempo para mejorar tu vida física, espiritual, mental y social para seguir siendo muy efectivo</h2>
+      </div>
+      <p data-leer>Somo el activo más importante de nuestra vida. Somos la única garantía para nosotros mismos.</p>
+      <p data-leer>La inversión en nosotros mismos es el único depósito que reporta beneficios independientemente de la situación económica o social. Para conseguirla debemos cuidarnos física, mental y espiritualmente.</p>
+      <p data-leer>Para mantener nuestra eficacia, debemos tomarnos el tiempo, para recargar las pilas. Es como afilar un hacha. Cuando los leñadores talan árboles, dedican tiempo a afilar el hacha para así poder seguir siendo efectivos; nunca es tiempo perdido y es una inversión que merece la pena. El leñador que no se detiene a afilar la cierra no cortará más árboles que el que sí lo hizo.</p>
+      <h3 class="subtitulo" data-leer>Las 4 dimensiónese de la vida humanas a tener en cuenta:</h3>
+      <ol class="lista-numerada">
+        <li data-leer><span><strong>Física:</strong> Debemos ser consciente de lo que comemos, hacer ejercicio con regularidad y solo permitirnos una dosis saludable de estrés.</span></li>
+        <li data-leer><span><strong>Espiritual:</strong> Ejercicios de atención plena, la oración y reflexión sobre nuestros valores y principio son prácticas esenciales. La práctica difiere para cada persona, pero el objetivo final es lograr la armonía dentro de uno mismo. También ayuda a definir una misión personal, es decir tu lugar en el mundo.</span></li>
+        <li data-leer><span><strong>Mentalmente,</strong> tenemos que dedicar más tiempo a nuestra aficiones y leer buenos libros. debemos reducir el tiempo que pasamos viendo la televisión y crear algo que valga la pena. Escribir un diario, poemas o cartas son algunos buenos ejemplos. También podemos participar en la planificación y organización de eventos para mantener nuestra mente activa.</span></li>
+        <li data-leer><span><strong>Socialmente,</strong> podemos esforzarnos por establecer relaciones sanas. Participar en actividades que involucren a otras personas, y mostrarles un amo sincero. Intentar convivir pacíficamente, ser personas encargadas y agradables.</span></li>
+      </ol>
+      <p data-leer>Sobre las 4 dimensiones anteriores, yo recomiendo escuchar el podcast de Marco Antonio Regil, ya que desde el primer punto,  la inversión en nosotros mismos yo lo asocio con el primer capitulo de su mismo podcast sobre que tu eres el amor de tu vida. También otros de sus capítulos del podcast tiene invitados para hablar de dedicar tiempo a la actividad física como en bicicleta y comidas veganas para mejorar la salud, aunque cualquiera la puede consumir. Sobre lo espiritual como muchas veces creemos que esta peleado con las finanzas cuando es todo lo contrario.</p>
+      <p data-leer>Y sobre las otras dos dimensiones fue que decidí decirme menos tiempo a ver la televisión y empezar a crear este canal de resúmenes de libros, porque también fue influenciado por  Fredy Vega el CEO de Platzi. Acerca de nunca parar de aprender, y sobre crear, porque crear no tiene nada que ver con ser bueno solo tiene que ver con crear. La misión de Fredy Vega es eliminar la promesa la mía es compartir buenos pensamientos y reflexiones, así como transmitir un poco de paz al mundo mediante este y otros libros, con la esperanza de que si alguien más las escucha se sienta conmovido por estas lecciones y motivadla. cambiar como lo hizo yo en su momento.</p>
+      <p data-leer>No debemos aislarnos de los demás. Serviremos de espejo social para loa demás. Cuanto más positivos sea el reflejo, mayor será la posibilidad de conocer a personas proactivas y adoptar su visión.</p>
+      <blockquote class="cita">
+        <span class="sello" aria-hidden="true"><svg><use href="#i-habito-7"/></svg></span>
+        <p data-leer>Tomata el tiempo para reflexionar y reponer tus fuerzas. Evaluar tu rendimiento te ayuda a ver con claridad en que debes trabajar.</p>
+      </blockquote>
+    </section>
 
-<!-- ================= CONTENIDO ================= -->
+    <!-- ----- 9 ----- -->
+    <section class="seccion" id="conclusion" data-capitulo="Conclusión" data-icono="i-cita">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-cita"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Conclusión</h2>
+      </div>
+      <h3 class="subtitulo" data-leer>Resumiendo los 7 hábitos son:</h3>
+      <ol class="lista-numerada lista-habitos">
+        <li data-leer><span class="icono-habito" aria-hidden="true"><svg><use href="#i-habito-1"/></svg></span><span>1. Ser proactivo</span></li>
+        <li data-leer><span class="icono-habito" aria-hidden="true"><svg><use href="#i-habito-2"/></svg></span><span>2. Empezar algo con el objetivo en mente</span></li>
+        <li data-leer><span class="icono-habito" aria-hidden="true"><svg><use href="#i-habito-3"/></svg></span><span>3. Establecer prioridades</span></li>
+        <li data-leer><span class="icono-habito" aria-hidden="true"><svg><use href="#i-habito-4"/></svg></span><span>4. Tener una mentalidad de ganar-ganar</span></li>
+        <li data-leer><span class="icono-habito" aria-hidden="true"><svg><use href="#i-habito-5"/></svg></span><span>5. Dar prioridad a comprender sobre ser comprendido.</span></li>
+        <li data-leer><span class="icono-habito" aria-hidden="true"><svg><use href="#i-habito-6"/></svg></span><span>6. Crear sinergia</span></li>
+        <li data-leer><span class="icono-habito" aria-hidden="true"><svg><use href="#i-habito-7"/></svg></span><span>7. Afilar el hacha.</span></li>
+      </ol>
+    </section>
 
-<main id="contenido">
+    <!-- ----- 10 ----- -->
+    <section class="seccion" id="prueba-esto" data-capitulo="Prueba esto" data-icono="i-habito-5">
+      <div class="cabecera-capitulo">
+        <svg class="icono" aria-hidden="true"><use href="#i-habito-5"/></svg>
+        <h2 class="titulo-capitulo" data-leer>Prueba esto</h2>
+      </div>
+      <ul class="lista-rombo">
+        <li data-leer>Aparece cuando te necesiten. A veces el simple hecho de esta ahí supone un gran apoyo.</li>
+        <li data-leer>Di siempre gracias para reconocer los esfuerzos de alguien, especialmente a alguien sin confianza.</li>
+        <li data-leer>Observa. Considera la posibilidad de escuchar con empatía y hacer preguntas sobre lo que molesta a  la otra persona. en lugar de divagar sobre tus experiencias.</li>
+      </ul>
+    </section>
 
-<!-- ===== Sección 1 ===== -->
+  </main>
 
-<section id="capitulo1">
+  <footer class="pie">
+    <p>Notas de lectura de Fern el Jaguar Negro · Doble clic en cualquier párrafo para escucharlo desde ahí</p>
+  </footer>
+</div>
 
-  <article>
+<!-- ==========================================================
+     Reproductor de audio
+     ========================================================== -->
+<section class="reproductor" aria-label="Reproductor de audio">
+  <div class="contenedor">
+    <div class="rep-info">
+      <svg class="icono" aria-hidden="true" id="rep-icono"><use href="#i-libro"/></svg>
+      <span class="rep-capitulo" id="rep-capitulo">Listo para escuchar</span>
+      <span class="rep-tiempo"><span id="rep-actual">0:00</span> / <span id="rep-total">0:00</span></span>
+    </div>
 
-  <h2>Los hábitos correctos son el secreto del éxito en la vida</h2>
+    <div class="rep-barra" id="rep-barra" role="slider" tabindex="0" aria-label="Progreso de la lectura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="rep-barra-relleno" id="rep-relleno"></div>
+    </div>
 
-  <p>
-  Los humanos necesitamos hábitos. Nuestras rutinas definen nuestro carácter
-  y ejercen una fuerza invisible sobre nuestro comportamiento.
-  </p>
+    <div class="rep-controles">
+      <div class="rep-botones">
+        <button class="rep-btn" type="button" id="btn-cap-ant" title="Capítulo anterior" aria-label="Capítulo anterior"><svg aria-hidden="true"><use href="#r-cap-ant"/></svg></button>
+        <button class="rep-btn" type="button" id="btn-menos10" title="Atrasar 10 minutos" aria-label="Atrasar 10 minutos"><svg aria-hidden="true"><use href="#r-girar-atras"/></svg><span class="num">10</span></button>
+        <button class="rep-btn" type="button" id="btn-menos5" title="Atrasar 5 minutos" aria-label="Atrasar 5 minutos"><svg aria-hidden="true"><use href="#r-girar-atras"/></svg><span class="num">5</span></button>
+        <button class="rep-btn" type="button" id="btn-atras" title="Párrafo anterior" aria-label="Párrafo anterior"><svg aria-hidden="true"><use href="#r-atras"/></svg></button>
+        <button class="rep-btn principal" type="button" id="btn-play" title="Reproducir" aria-label="Reproducir"><svg aria-hidden="true"><use href="#r-play" id="uso-play"/></svg></button>
+        <button class="rep-btn" type="button" id="btn-adelante" title="Párrafo siguiente" aria-label="Párrafo siguiente"><svg aria-hidden="true"><use href="#r-adelante"/></svg></button>
+        <button class="rep-btn" type="button" id="btn-mas5" title="Adelantar 5 minutos" aria-label="Adelantar 5 minutos"><svg aria-hidden="true"><use href="#r-girar-adelante"/></svg><span class="num">5</span></button>
+        <button class="rep-btn" type="button" id="btn-mas10" title="Adelantar 10 minutos" aria-label="Adelantar 10 minutos"><svg aria-hidden="true"><use href="#r-girar-adelante"/></svg><span class="num">10</span></button>
+        <button class="rep-btn" type="button" id="btn-cap-sig" title="Capítulo siguiente" aria-label="Capítulo siguiente"><svg aria-hidden="true"><use href="#r-cap-sig"/></svg></button>
+        <button class="rep-btn" type="button" id="btn-stop" title="Detener" aria-label="Detener"><svg aria-hidden="true"><use href="#r-stop"/></svg></button>
+      </div>
 
-  <p>
-  La mejor manera de alcanzar cualquier objetivo que merezca la pena es
-  entrenarnos para hacer las cosas que nos llevarán a conseguir nuestro
-  objetivo sin esfuerzo.
-  </p>
-
-  <p>
-  La parte más difícil y la más importante es estar dispuesto a introducir
-  un cambio duradero en tu vida. El verdadero cambio ocurre de adentro
-  hacia afuera.
-  </p>
-
-  <p>
-  Se pueden aprender habilidades específicas para conseguir cambios de comportamiento.
-  </p>
-
-  <blockquote>
-  "El cambio de carácter es más duradero que el cambio de comportamiento"
-  </blockquote>
-
-  <p>
-  Se debe ajustar la forma de ver el mundo, las creencias y hábitos para encaminarse hacia un éxito sostenido.
-  </p>
-
-  <p>
-  Cualidades como la fidelidad, integridad y honradez solo pueden surgir del interior.
-  </p>
-
-  <p>
-  Se pueden ajustar las creencias y desarrollar los hábitos que te harán altamente efectivo.
-  </p>
-
-  </article>
-
-</section>
-
-<!-- ===== Sección 2 ===== -->
-
-<section id="capitulo2">
-
-<article>
-
-<h2>Céntrate en áreas específicas de tu vida y modifica tus paradigmas</h2>
-
-<!-- ===========================================
-     7 ÁREAS CLAVE
-=========================================== -->
-
-<ol class="areas-clave">
-    <li>Actuar, no reaccionar.</li>
-    <li>Prever las consecuencias antes de poner manos a la obra.</li>
-    <li>Establecer prioridades en vez de priorizar la agenda.</li>
-    <li>Buscar beneficios comunes.</li>
-    <li>Escuchar a los demás antes de intentar ser escuchado.</li>
-    <li>Trabajar con los demás para conseguir resultados de manera exponencial.</li>
-    <li>Mantener en funcionamiento un sistema efectivo.</li>
-</ol>
-
-  <p>
-  Una vez centrada la atención en esas áreas clave se deberá empezar a explorar
-  los paradigmas.
-  </p>
-
-  <p>
-  Los paradigmas son los lentes a través de los cuales vemos el mundo que nos
-  rodea. Dos personas pueden mirar a una multitud y ver cosas totalmente
-  diferentes.
-  </p>
-
-  <p>
-  Una persona con un paradigma negativo verá continuamente la negatividad,
-  mientras que con uno positivo encontrará consuelo incluso en el dolor.
-  </p>
-
-  <p>
-  Nuestro conjunto de paradigmas determina nuestro carácter. Esos paradigmas
-  pueden marcar la diferencia entre el éxito y el fracaso en los negocios y en
-  las relaciones. El cambio de patrón se produce cuando cuestionamos nuestros
-  comportamientos y actitudes y los modificamos progresivamente.
-  </p>
- <!-- ===========================================
-      HISTORIA DEL METRO
-  =========================================== -->
-
-  <div class="historia-metro">
-
-      <p>
-          Historia del metro
-      </p>
-
-      <p>
-          Mientras Stephen Covey viajaba un domingo por la mañana en un vagón
-          del metro relativamente silencioso. Un hombre y sus hijos subieron,
-          y el vehículo se volvió ruidoso inmediatamente. Sorprendentemente el
-          hombre no hizo nada para controlar a sus hijos.
-      </p>
-
-      <p>
-          Covey se irritó tanto por el ruido que pidió al padre que se encargara
-          de sus hijos. El hombre respondió que no se había percatado del
-          comportamiento de sus hijos, ya que acababan de salir del hospital
-          donde su amada esposa y madre de sus hijos había muerto. No quería
-          controlar a sus hijos porque estaban angustiados.
-      </p>
-
-      <p>
-          Esta respuesta hizo que el estado de ánimo de Covey pasara de
-          irritación y enfado a compasión y voluntad de ayudar. Este es el poder
-          del paradigma.
-      </p>
-
+      <div class="rep-ajustes">
+        <label title="Voz">
+          <svg aria-hidden="true"><use href="#r-voz"/></svg>
+          <span class="oculto">Voz</span>
+          <select class="rep-select" id="sel-voz" aria-label="Voz"></select>
+        </label>
+        <label title="Velocidad">
+          <svg aria-hidden="true"><use href="#r-velocidad"/></svg>
+          <select class="rep-select" id="sel-velocidad" aria-label="Velocidad">
+            <option value="0.75">0.75×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+            <option value="1.75">1.75×</option>
+            <option value="2">2×</option>
+          </select>
+        </label>
+        <label title="Capítulo">
+          <select class="rep-select" id="sel-capitulo" aria-label="Ir al capítulo"></select>
+        </label>
+      </div>
+    </div>
+    <p class="rep-aviso oculto" id="rep-aviso">Tu navegador no tiene lectura en voz alta. Prueba con Chrome, Edge o Safari.</p>
   </div>
-
-  <p>
-      Los cambios de paradigmas no suelen ser repentinos. Requieren un intento
-      voluntario de cambiar la forma en que se perciben las cosas para
-      desarrollar cualidades universalmente reconocidas como caritativas.
-  </p>
-
-  <blockquote>
-      Nuestros paradigmas, correctos o incorrectos, son las fuentes de nuestra
-      actitud y comportamiento y, en última instancia, de nuestras relaciones
-      con los demás. Stephen R. Covey.
-  </blockquote>
-  <p>
-7 áreas clave para ser una persona altamente efectiva.
-</p>
-
-
-</article>
-
 </section>
 
-<!-- ===== Sección 3 ===== -->
-
-<section id="capitulo3">
-
-<article>
-
-<h2>Debemos desarrollar nuestra capacidad proactiva en vez de reactiva</h2>
-
-  <p>
-  Ser proactivo significa asumir la responsabilidad de tus actos en lugar de
-  culpar a las circunstancias.
-  </p>
-
-  <p>
-  Las personas reactivas hacen que su comportamiento y emociones suelen estar
-  dictados por las circunstancias y los sentimientos externos.
-  </p>
-
-  <p>
-  Cuando pide un taxi y otra persona se sube, lo más probable es que le eches
-  la culpa. Las personas reactivas tampoco asumen responsabilidades cuando las
-  cosas no salen según lo previsto.
-  </p>
-
-  <p>
-  Las personas proactivas creen que su estado de ánimo o su comportamiento
-  están en función de su actitud interna. En lugar de culpar a los demás por el
-  fracaso, buscan el camino a seguir.
-  </p>
-
-  <p>
-  Covey describe a las personas proactivas en función de 2 círculos
-  concéntricos:
-  </p>
-
-  <ul class="circulos">
-    <li>Círculo de preocupación.</li>
-    <li>Círculo de influencia.</li>
-  </ul>
-
-  <p>
-  Lo que yo Fern el Jaguar Negro siempre he relacionado con la plegaria de la
-  serenidad, aquella que dice:
-  </p>
-
-  <blockquote>
-      Acepta las cosas que no puedes cambiar, ten el valor de cambiar las que
-      sí puedes y ten la sabiduría para conocer las diferencias.
-  </blockquote>
-
-  <p>
-  Esto porque el primer círculo, el de las preocupaciones, como su nombre lo
-  indica se refiere a las cosas que no podemos cambiar, como las facturas, los
-  préstamos, el clima, la política y la economía. Mientras que el segundo
-  círculo, el de las influencias, representa lo que sí podemos cambiar. El
-  círculo de influencia crece cuando nos enfocamos en lo que podemos cambiar y
-  se reduce cuando nos centramos en temas sobre los que tenemos poco o ningún
-  control.
-  </p>
-
-  <p>
-  La proactividad puede convertirnos en una persona muy competente en las
-  circunstancias más extremas.
-  </p>
-
-  <p>
-  Recuerdo cuando yo realicé una investigación sobre OKRs (Objetivos clave),
-  Inteligencia artificial y Benchmarking y se lo presenté a mi Manager. Lo
-  primero que me preguntó fue si alguien me lo había solicitado y yo respondí
-  que fue por iniciativa propia, para poner mi granito de arena en la compañía,
-  a lo que él respondió que le sorprendía positivamente mi proactividad, algo
-  que me hizo muy feliz y me motivó a ser proactivo, tomando la iniciativa.
-  Desde entonces los otros gerentes me buscaban directamente a mí para
-  investigar temas y hacer presentaciones.
-  </p>
-
-  <p>
-  Otro caso que presenta el libro es cuando Victor Frankl, neurólogo austriaco,
-  fue encarcelado repentinamente en campos de concentración alemanes durante la
-  segunda guerra mundial. A pesar de las torturas y condiciones deplorables no
-  dejó de responder en lugar de reaccionar a las circunstancias. Toda su
-  atención se centró en su mente, ya que era lo único que podía controlar.
-  Pensó en una vida más feliz y en cómo narraría a los demás sus experiencias
-  en los campos de concentración.
-  </p>
-
-  <p>
-  Se puede desafiar a uno mismo a ser proactivo durante 30 días. Elige asumir
-  la responsabilidad cuando tengas la tentación de culpar a otros por tus
-  aprietos.
-  </p>
-
-  <p>
-  Recuerda que el verdadero problema no es el problema en sí, sino cómo se
-  reacciona ante él.
-  </p>
-
-</article>
-
-</section>
-
-<!-- ===== Sección 4 ===== -->
-
-<section id="capitulo4">
-
-<article>
-
-<h2>Aprende a crear imágenes mentales concretas y mensajes claros sobre tu objetivo</h2>
-
-<p>
-Hacemos las cosas 2 veces. Primero concebimos la idea en nuestra mente y
-luego la ejecutamos en el mundo real. Para tener éxito se debe visualizar
-lo que significa triunfar y luego ponerlo en práctica.
-</p>
-
-<blockquote>
-    La planificación adecuada es la clave para la ejecución impecable de
-    cualquier objetivo que merezca la pena.
-</blockquote>
-
-<p>
-Dedicar tiempo a la planificación, escribir objetivos finales, anticipar
-los obstáculos y planificar las soluciones con antelación. No se perderá
-si se piden indicaciones.
-</p>
-
-<p>
-La visualización ayuda a aumentar la eficacia. Piensa en esto: si te
-murieras hoy, ¿qué te gustaría que dijeran en tu funeral?
-</p>
-
-<p>
-Muchos de nosotros trabajamos con eficiencia pero no con eficacia.
-Conseguimos objetivos que al final no importan.
-</p>
-
-<p>
-Lo anterior me recordó una cita del clásico cuento de Alicia en el país
-de las maravillas, en la parte en que el gato risón le dice a Alicia:
-</p>
-
-<blockquote>
-    Si no sabes a dónde vas no importa qué camino tomes.
-</blockquote>
-
-<p>
-Sin un objetivo claro en mente, podrías estar progresando, pero no en la
-dirección correcta.
-</p>
-
-<p>
-Lo que recuerda otra cita:
-</p>
-
-<blockquote>
-    Es mejor dar cien pasos en la dirección correcta que mil en la equivocada.
-</blockquote>
-
-<p>
-Ser efectivo significa perseguir las cosas que verdaderamente importan y
-comprender que todo lo demás es una pérdida de tiempo y esfuerzo.
-</p>
-
-<p>
-Lo que recuerda el libro <em>El sutil arte de que casi todo te importe un
-carajo</em> de Mark Manson.
-</p>
-
-<p>
-Las personas proactivas no se limitan a alcanzar objetivos al azar. Viven
-su vida con determinación porque son capaces de ver el panorama general e
-invertir sus recursos en lo que realmente importa.
-</p>
-
-<p>
-Para definir tus objetivos y forma de pensar, escribir sobre tu ideología.
-Es un documento que aclara tus principios y valores fundamentales. Tu
-declaración de ideología guiará tus acciones. Redactar una declaración de
-este tipo requiere una profunda reflexión, no debe hacerse a las prisas
-porque formará los cimientos de tu vida.
-</p>
-
-<blockquote>
-    Una vez que tengas esa declaración, tendrás la esencia de tu propia
-    proactividad. Tienes la visión y valores que dirigirán tu vida.
-    Stephen R. Covey.
-</blockquote>
-
-</article>
-
-</section>
-
-<!-- ===== Sección 5 ===== -->
-
-<section id="capitulo5">
-
-<article>
-
-<h2>Establece tus prioridades y busca resultados que sean beneficiosos para todos</h2>
-
-<p>
-Hay muchas cosas que acaparan nuestra atención. Si no te ocupas,
-sacrificarás las cosas que importan por otras que no, pero que parecen
-necesitar nuestra atención urgentemente.
-</p>
-
-<blockquote>
-    Utiliza tu tiempo para establecer tus prioridades en lugar de priorizar
-    tu agenda.
-</blockquote>
-
-<p>
-Para hacer esto Covey propone organizarse usando una matriz Eisenhower, que
-es una matriz dividida en 4 cuadrantes:
-</p>
-
-<ul class="circulos">
-    <li>Cosas urgentes e importantes.</li>
-    <li>Cosas importantes y no urgentes.</li>
-    <li>Cosas urgentes pero no importantes.</li>
-    <li>Cosas ni importantes ni urgentes.</li>
-</ul>
-
-<p>
-Las más importantes es la segunda categoría.
-</p>
-
-<p>
-Yo personalmente desde que leí esto, lo he aplicado en todos mis trabajos,
-lo que ha servido para organizar mis actividades y siempre entregar la
-información en tiempo y forma.
-</p>
-
-
-<!-- ===========================================
-     MENTALIDAD DE GANAR-GANAR
-=========================================== -->
-
-<section class="seccion-ganar-ganar">
-
-    <p class="ganar-ganar-titulo">
-        Mentalidad de ganar-ganar
-    </p>
-
-    <p>
-        En la mayoría de las situaciones, pensamos que otra persona tiene que
-        perder para que nosotros ganemos, pero esto es una idea errónea,
-        porque dos personas con enfoque ganar-perder pueden acabar perdiendo.
-    </p>
-
-    <p>
-        Normalmente hay suficiente para las necesidades de todos, pero no para
-        la codicia de todos.
-    </p>
-
-    <p>
-        Cuando pensamos en ganar-ganar, creamos relaciones positivas que serán
-        muy gratificantes a largo plazo.
-    </p>
-
-    <p>
-        Asegúrate de que todos salgan satisfechos en una negociación, aunque
-        no se llegue a un acuerdo. Mientras las condiciones satisfagan a ambas
-        partes, no es necesario manipular o presionar a la otra persona. Si
-        este es el caso, ambos pierden: al fin y al cabo, no todo el mundo se
-        siente bien después de presionar a alguien.
-    </p>
-
-    <p>
-        Para tener una mentalidad de ganar-ganar, tenemos que ser sensibles y
-        pacientes. Estas cualidades crearán una atmósfera de confianza mutua
-        para todos.
-    </p>
-
-    <p>
-        ¿Qué se puede hacer para conseguir una situación en la que todos salgan
-        ganando en nuestra relación con cónyuges, hijos, padres y compañeros
-        del trabajo? Habla con ellos para probar este nuevo acuerdo.
-    </p>
-
-</section>
-
-</article>
-
-</section>
-
-<!-- ===== Sección 6 ===== -->
-
-<section id="capitulo6">
-
-<article>
-
-<!-- ===========================================
-     CAPÍTULO 6
-=========================================== -->
-
-<h2>
-    Establece buenas relaciones con los demás realizando depósitos en sus
-    cuentas bancarias emocionales
-</h2>
-
-<p>
-    La buena voluntad, el tiempo y el esfuerzo son los recursos que gastamos
-    con los demás.
-</p>
-
-<p>
-    Cuanto más de ello invirtamos, más grandes serán nuestros depósitos
-    emocionales. Cada vez que hagamos daño a otras personas, estaremos
-    retirando estos. De este modo, el estado de ánimo de nuestras relaciones
-    vendrá determinado por el saldo en su cuenta emocional. Un saldo positivo
-    indica una relación sana, y viceversa.
-</p>
-
-<p>
-    La mejor estrategia para resolver posibles problemas es prevenirlos.
-</p>
-
-<blockquote>
-    Cumplir las promesas es una señal de confianza, la moneda más valiosa del
-    banco emocional.
-</blockquote>
-
-<p>
-    4 formas de mantener relaciones excelentes
-</p>
-
-<ol class="relaciones-excelentes">
-    <li>
-        <strong>Empatía y una excelente capacidad de escucha:</strong>
-        el egoísmo, la escasa empatía y las promesas incumplidas vuelven como karma.
-    </li>
-
-    <li>
-        <strong>Integridad personal a través de la lealtad y sensibilidad
-        hacia las necesidades de los demás:</strong>
-        hablar mal de la gente es lo contrario de esta virtud. Estar dispuesto
-        a defender a alguien en su ausencia es un signo de cortesía.
-    </li>
-
-    <li>
-        <strong>Dedica tiempo a los demás:</strong>
-        implicarse en las vidas ajenas es una forma sencilla de mantener
-        relaciones sanas.
-    </li>
-
-    <li>
-        <strong>Rendir cuentas:</strong>
-        los que reconocen sus errores y se disculpan tienen mayores depósitos
-        en el banco emocional.
-    </li>
-</ol>
-
-<p>
-    ¿Cómo nos sentiríamos si el médico nos diera unas pastillas sin siquiera
-    escucharnos? Efectivamente, aceptaríamos sus indicaciones a disgusto.
-    Esto lo hacemos todo el tiempo con quienes nos rodean. Apenas escuchamos
-    para comprender; escuchamos para responder. Proyectamos nuestras
-    preocupaciones y pensamientos en los demás.
-</p>
-
-<p>
-    La empatía es una de las acciones más valiosas en las que podemos invertir
-    para realizar buenos depósitos e influir positivamente en la vida de los
-    demás. La escucha empática requiere que nos impliquemos con la forma de
-    ver el mundo de la otra persona. Tenemos que sentir lo que siente y pensar
-    lo que piensa.
-</p>
-
-<p>
-    Cuando practicamos la escucha empática, los demás se abren más con nosotros
-    y aceptan nuestros consejos porque se dan cuenta de que estamos en sintonía
-    con ellos. Por eso los buenos oyentes suelen tener relaciones sanas.
-</p>
-
-<p>
-    Recuerdo cuando en una comida en el trabajo escuchaba atentamente lo que
-    los demás decían, sin decirles nada, dejándolos hablar antes de hablar yo.
-    De esa manera me gané su confianza.
-</p>
-
-</article>
-
-</section>
-
-<!-- ===== Sección 7 ===== -->
-
-<!-- ===========================================
-     PUNTO CLAVE 7: CREA SINERGIA
-=========================================== -->
-
-<section id="capitulo7">
-
-    <article>
-
-        <h2>Ser respetuoso y abierto son los requisitos esenciales para conseguir sinergia</h2>
-
-        <p>
-            Cuando la suma es más que las partes combinadas, aparecerá la
-            sinergia. En otras palabras, uno más uno debe ser mayor que dos.
-        </p>
-
-        <blockquote>
-            La sinergia exige que aportemos cosas diferentes y debemos valorarlo.
-        </blockquote>
-
-        <p>
-            Todos los hábitos anteriores construyen el siguiente:
-        </p>
-
-        <ol class="lista-sinergia">
-            <li>Asumir responsabilidades.</li>
-
-            <li>Escuchar a los demás para entenderlos.</li>
-
-            <li>Valorar las contribuciones de los demás.</li>
-
-            <li>
-                Aplicarlas para resolver un problema común con el fin de
-                generar sinergia.
-            </li>
-        </ol>
-
-        <p>
-            Después de leer este libro sobre el hábito de la sinergia, me llevó
-            a investigar más del tema, por lo que di con el podcast de Jorge
-            Serratos, Sinergéticos, el cual es altamente recomendable.
-        </p>
-
-        <p>
-            David Lilienthal fue nombrado director de la Comisión de Energía
-            Atómica tras la Segunda Guerra Mundial. Reunió un equipo de las
-            mejores mentes del país. Dedicó las primeras semanas a que su equipo
-            se conociera. Fue muy criticado por ello. Su objetivo era crear una
-            atmósfera de confianza. Este ejercicio dio lugar a un ambiente de
-            trabajo saludable que produjo excelentes resultados.
-        </p>
-
-        <p>
-            Todos los miembros del grupo sentían respeto por los demás y
-            encontraban soluciones a las discrepancias. Al observarse unos a
-            otros como personalidades, su respeto se convirtió en comprensión.
-            Como resultado, la combinación de conocimientos dio lugar a
-            resultados efectivos.
-        </p>
-
-        <p>
-            Esta estrategia de comunicación es factible y replicable en
-            cualquier grupo. Su belleza reside en la comunicación respetuosa.
-        </p>
-
-        <p>
-            Lo que a mí me recuerda cuando participé en sesiones de Team
-            Building con mis compañeros en todos los trabajos que he tenido,
-            donde he propuesto desde comidas hasta dinámicas para conocernos,
-            como GoKart y Gotcha.
-        </p>
-
-        <p>
-            El respeto requiere una gran madurez. El reconocimiento de las
-            habilidades de los demás es suficiente para obtener resultados
-            productivos. La confianza es un elemento clave de una colaboración
-            madura.
-        </p>
-
-        <p>
-            Debemos interactuar con los demás con un motivo sincero. El
-            resultado puede estar fuera de nuestro control, pero debemos
-            mantenernos optimistas y abiertos.
-        </p>
-
-        <p>
-            Abrir la mente es esencial para lograr la sinergia. Podemos
-            encontrarla en nuestras relaciones con las personas con las que no
-            nos llevamos bien si combinamos la confianza en nosotros mismos,
-            la mente abierta y analizamos sus puntos de vista con objetividad.
-        </p>
-
-    </article>
-
-</section>
-
-<!-- ===== Sección 8 ===== -->
-
-<!-- ===========================================
-     PUNTO CLAVE 8: AFILA LA SIERRA
-=========================================== -->
-
-<section id="capitulo8">
-
-<h2>Dedica tiempo para mejorar tu vida física, espiritual, mental y social para seguir siendo efectivo</h2>
-
-    <article>
-
-        <p>
-            Somos el activo más importante de nuestra vida. Somos la única
-            garantía para nosotros mismos.
-        </p>
-
-        <p>
-            La inversión en nosotros mismos es el único depósito que reporta
-            beneficios independientemente de la situación económica o social.
-            Para conseguirla debemos cuidarnos física, mental y espiritualmente.
-        </p>
-
-        <p>
-            Para mantener nuestra eficacia, debemos tomarnos el tiempo para
-            recargar las pilas. Es como afilar un hacha. Cuando los leñadores
-            talan árboles, dedican tiempo a afilar el hacha para así poder
-            seguir siendo efectivos; nunca es tiempo perdido y es una inversión
-            que merece la pena. El leñador que no se detiene a afilar la sierra
-            no cortará más árboles que el que sí lo hizo.
-        </p>
-
-        <p>
-            Las 4 dimensiones de la vida humana a tener en cuenta:
-        </p>
-
-        <ol>
-            <li>
-                <strong>Física:</strong>
-                Debemos ser conscientes de lo que comemos, hacer ejercicio con
-                regularidad y solo permitirnos una dosis saludable de estrés.
-            </li>
-
-            <li>
-                <strong>Espiritual:</strong>
-                Ejercicios de atención plena, la oración y la reflexión sobre
-                nuestros valores y principios son prácticas esenciales. La
-                práctica difiere para cada persona, pero el objetivo final es
-                lograr la armonía dentro de uno mismo. También ayuda a definir
-                una misión personal, es decir, tu lugar en el mundo.
-            </li>
-
-            <li>
-                <strong>Mental:</strong>
-                Tenemos que dedicar más tiempo a nuestras aficiones y leer
-                buenos libros. Debemos reducir el tiempo que pasamos viendo la
-                televisión y crear algo que valga la pena. Escribir un diario,
-                poemas o cartas son algunos buenos ejemplos. También podemos
-                participar en la planificación y organización de eventos para
-                mantener nuestra mente activa.
-            </li>
-
-            <li>
-                <strong>Social:</strong>
-                Podemos esforzarnos por establecer relaciones sanas. Participar
-                en actividades que involucren a otras personas y mostrarles un
-                amor sincero. Intentar convivir pacíficamente y ser personas
-                encargadas y agradables.
-            </li>
-        </ol>
-
-        <p>
-            Sobre las cuatro dimensiones anteriores, yo recomiendo escuchar el
-            podcast de Marco Antonio Regil, ya que desde el primer punto, la
-            inversión en nosotros mismos, yo lo asocio con el primer capítulo
-            de su mismo podcast sobre que tú eres el amor de tu vida. También
-            otros capítulos de su podcast tienen invitados para hablar de
-            dedicar tiempo a la actividad física, como andar en bicicleta y
-            consumir comidas veganas para mejorar la salud, aunque cualquiera
-            puede consumirlas.
-        </p>
-
-        <p>
-            Sobre lo espiritual, muchas veces creemos que está peleado con las
-            finanzas, cuando puede ser todo lo contrario.
-        </p>
-
-        <p>
-            Y sobre las otras dos dimensiones fue que decidí dedicar menos
-            tiempo a ver la televisión y empezar a crear este canal de resúmenes
-            de libros, porque también fui influenciado por Fredy Vega, CEO de
-            Platzi, acerca de nunca parar de aprender y sobre crear, porque
-            crear no tiene nada que ver con ser bueno, solo tiene que ver con
-            crear.
-        </p>
-
-        <p>
-            La misión de Fredy Vega es eliminar la pobreza; la mía es compartir
-            buenos pensamientos y reflexiones, así como transmitir un poco de
-            paz al mundo mediante este y otros libros, con la esperanza de que,
-            si alguien más las escucha, se sienta conmovido por estas lecciones
-            y motivado a cambiar, como lo hizo conmigo en su momento.
-        </p>
-
-        <p>
-            No debemos aislarnos de los demás. Serviremos de espejo social para
-            los demás. Cuanto más positivo sea el reflejo, mayor será la
-            posibilidad de conocer a personas proactivas y adoptar su visión.
-        </p>
-
-        <blockquote>
-            Tómate el tiempo para reflexionar y reponer tus fuerzas. Evaluar tu
-            rendimiento te ayuda a ver con claridad en qué debes trabajar.
-        </blockquote>
-
-    </article>
-
-</section>
-
-
-<!-- ===========================================
-     CONCLUSIÓN
-=========================================== -->
-
-<section id="capitulo9">
-
-    <h2>Conclusión</h2>
-
-    <p>
-        Resumiendo los 7 hábitos son:
-    </p>
-
-    <ol>
-        <li>Ser proactivo.</li>
-        <li>Empezar algo con el objetivo en mente.</li>
-        <li>Establecer prioridades.</li>
-        <li>Tener una mentalidad de ganar-ganar.</li>
-        <li>Dar prioridad a comprender sobre ser comprendido.</li>
-        <li>Crear sinergia.</li>
-        <li>Afilar el hacha.</li>
-    </ol>
-
-    <h3>Prueba esto</h3>
-
-    <ul>
-        <li>
-            Aparece cuando te necesiten. A veces el simple hecho de estar ahí
-            supone un gran apoyo.
-        </li>
-
-        <li>
-            Di siempre gracias para reconocer los esfuerzos de alguien,
-            especialmente a alguien sin confianza.
-        </li>
-
-        <li>
-            Observa. Considera la posibilidad de escuchar con empatía y hacer
-            preguntas sobre lo que molesta a la otra persona, en lugar de
-            divagar sobre tus experiencias.
-        </li>
-    </ul>
-
-</section>
-<!-- ===== Podcast ===== -->
-
-<section id="capitulo10">
-
-    <article>
-
-        <h2>Escucha el podcast</h2>
-
-        <!-- ===========================================
-             ESCUCHA AQUÍ
-        =========================================== -->
-
-        <h3>Escucha aquí</h3>
-
-        <audio controls>
-            <source src="Los_7_Hábitos__Cómo_Cambiar_tus_Paradigmas_y_Desatar_tu_Proacti.m4a" type="audio/mp4">
-            Tu navegador no soporta el elemento de audio.
-        </audio>
-
-
-        <!-- ===========================================
-             SPOTIFY
-        =========================================== -->
-
-        <h3>También puedes escucharlo en Spotify</h3>
-
-        <iframe
-            src="https://open.spotify.com/embed/episode/0FT5HLrimDviIdRHCAZYMM"
-            width="100%"
-            height="232"
-            frameborder="0"
-            allowtransparency="true"
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy">
-        </iframe>
-
-    </article>
-
-</section>
-<!-- ===== YouTube ===== -->
-
-<section id="capitulo11">
-
-<article>
-
-<h2>Video en YouTube</h2>
-
-<iframe
-    width="560"
-    height="315"
-    src="https://www.youtube.com/embed/Ll2cBdpl5fM"
-    title="Los 7 hábitos de la gente altamente efectiva"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen>
-</iframe>
-
-</article>
-
-</section>
-
-
-</main>
-
+<script src="js/audio.js"></script>
 </body>
-
 </html>
-
